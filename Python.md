@@ -1,2 +1,9 @@
-### Here is my Python Entry!
+### Syntax & Semantics
+
+### Supported Paradigms
+
+### Data Structures and Libraries
+
+### Under-The-Hood
+
 
