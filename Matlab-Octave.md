@@ -1,1 +1,9 @@
-### Here is my Matlab/Octave Entry!
+### Syntax & Semantics
+
+### Supported Paradigms
+
+### Data Structures and Libraries
+
+### Under-The-Hood
+
+
