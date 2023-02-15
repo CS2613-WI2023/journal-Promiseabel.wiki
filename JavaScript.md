@@ -23,6 +23,16 @@ With JavaScipt having the ability to change HTML/CSS functionalities within its 
 
 > ### Basics
 >> For Each Javascript Statement there must be a semi-colon ```;``` at the end so the program knows to execute it.
+>> Variables
+>>>```javascript
+>>>// How to declare variables:
+>>>var x;
+>>>let y;
+>>>const z; //variables declared with const cannot be changed later 
+>>>
+>>>
+>>>
+>>>```
 
 
 ***
