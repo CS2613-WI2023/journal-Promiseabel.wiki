@@ -199,9 +199,65 @@ class RaceHorse extends Horse{
 
 </details>
 
+<details><summary><h7>Conditional Statements<h7></summary>
+
+The traditional if/else/else-if is written like this in javascript
+```js
+if (condition1) {
+  //  block of code to be executed if condition1 is true
+} else if (condition2) {
+  //  block of code to be executed if the condition1 is false and condition2 is true
+} else {
+  //  block of code to be executed if the condition1 is false and condition2 is false
+}
+```
+
+Javascript, like java also has switch statements, which can be more efficient than if statements in some cases
+```js
+switch(expression) {
+  case x:
+    // code block
+    break;
+  case y:
+    // code block
+    break;
+  default:
+    // code block
+}
+```
+
+</details>
+
 <details><summary><h7>Loops<h7></summary>
 
+Aside the typical while/do-while loops we also have 3 different kinds of for loops
 
+For
+```js
+for (let i = 2005; i < 2010; i++) {
+  text += "Year: " + i + "<br>";
+}
+```
+
+For in
+```js
+const person = {fname:"John", lname:"Doe", age:25};
+
+let text = "";
+for (let x in person) {
+  text += person[x];
+}
+```
+
+For of
+```js
+const cars = ["BMW", "Volvo", "Mini"];
+
+let text = "";
+for (let x of cars) {
+  text += x;
+}
+```
 
 </details>
 
