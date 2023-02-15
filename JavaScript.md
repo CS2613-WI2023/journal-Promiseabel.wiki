@@ -22,6 +22,7 @@ With JavaScipt having the ability to change HTML/CSS functionalities within its 
 <details><summary><h2>Syntax & Semantics<h2></summary>
 
 <details><summary><h7>Variables<h7></summary>
+<br>
 For Each Javascript Statement there must be a semi-colon ```;``` at the end so the program knows to execute it.
 
 ```javascript
@@ -31,10 +32,12 @@ const z; //variables declared with const cannot be changed later
 
 x = "John Doe"; //Strings are written within double or single quotes
 ```
-
+***
 </details>
 
-<details><summary><h7>Operators<h7></summary>
+<details><summary><h7>Operators<h7></summary> 
+
+<br>
 
 ```javascript
 x = 6; //The assignment operator used to assign values to variables 
@@ -66,10 +69,12 @@ y = 4;
 ||	Logical Or
 !	Logical Not
 ```
-
+***
 </details>
 
 <details><summary><h7>Data Types<h7></summary>
+
+<br>
 
 JavaScript has 8 Datatypes
 1. String 
@@ -114,11 +119,13 @@ let brands = ["Nike", "Adidas", "Champion"];
 //3. A date
 let date = new Date("2023-02-15");
 ``` 
-
+***
 </details>
 
 
 <details><summary><h7>Objects/Classes<h7></summary>
+
+<br>
 
 Objects in Javascript are also classes that can be defined. Check the following example:
 ```js
@@ -162,10 +169,12 @@ class Horse{
 
 }
 ```
-
+***
 </details>
 
 <details><summary><h7>Inheritance<h7></summary>
+
+<br>
 
 Inheritance in JavaScript is also done simply with the extend call. Check the following example that's in object/classes code block
 ```js
@@ -196,10 +205,12 @@ class RaceHorse extends Horse{
     }
 }
 ```
-
+***
 </details>
 
 <details><summary><h7>Conditional Statements<h7></summary>
+
+<br>
 
 The traditional if/else/else-if is written like this in javascript
 ```js
@@ -225,10 +236,12 @@ switch(expression) {
     // code block
 }
 ```
-
+***
 </details>
 
 <details><summary><h7>Loops<h7></summary>
+
+<br>
 
 Aside the typical while/do-while loops we also have 3 different kinds of for loops
 
@@ -258,10 +271,44 @@ for (let x of cars) {
   text += x;
 }
 ```
+***
+</details>
+
+<details><summary><h7>Asynchronous<h7></summary>
+
+<br>
+
+A unique aspect to Javascript is Asynchronous Programming.
+
+3 key terms are:
+
+> Promise: Represents the eventual completion (or failure) of an asynchronous operation and its resulting value.
+
+> Async: A function that always returns a promise.
+
+> Await: JavaScript will wait until that promise settles and returns its result.
+
+```js
+async function f() {
+  let promise = Promise.resolve(1);
+  let result = await promise; 
+  return result;
+}
+```
+***
+</details>
+
+<details><summary><h7>References<h7></summary>
+
+[W3Schools](https://www.w3schools.com/js/default.asp)
+> Used throughout this section
+
+[Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)
+[Async/Await](https://javascript.info/async-await)
+>References for the Asynchronous subsection
 
 </details>
 
-***
 </details>
 
 <details><summary><h2>Supported Paradigms<h2></summary>
