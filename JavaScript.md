@@ -21,10 +21,9 @@ With JavaScipt having the ability to change HTML/CSS functionalities within its 
 
 <details><summary><h2>Syntax & Semantics<h2></summary>
 
-> ### Basics
-For Each Javascript Statement there must be a semi-colon ```;``` at the end so the program knows to execute it.<br>
+<details><summary><h7>Variables<h7></summary>
+For Each Javascript Statement there must be a semi-colon ```;``` at the end so the program knows to execute it.
 
-Variables
 ```javascript
 var x;
 let y;
@@ -33,7 +32,10 @@ const z; //variables declared with const cannot be changed later
 x = "John Doe"; //Strings are written within double or single quotes
 ```
 
-Operators
+</details>
+
+<details><summary><h7>Operators<h7></summary>
+
 ```javascript
 x = 6; //The assignment operator used to assign values to variables 
 y = 4;
@@ -65,7 +67,9 @@ y = 4;
 !	Logical Not
 ```
 
-Data Types
+</details>
+
+<details><summary><h7>Data Types<h7></summary>
 
 JavaScript has 8 Datatypes
 1. String 
@@ -111,6 +115,11 @@ let brands = ["Nike", "Adidas", "Champion"];
 let date = new Date("2023-02-15");
 ``` 
 
+</details>
+
+
+<details><summary><h7>Objects/Classes<h7></summary>
+
 Objects in Javascript are also classes that can be defined. Check the following example:
 ```js
 class Horse{
@@ -154,6 +163,47 @@ class Horse{
 }
 ```
 
+</details>
+
+<details><summary><h7>Inheritance<h7></summary>
+
+Inheritance in JavaScript is also done simply with the extend call. Check the following example that's in object/classes code block
+```js
+class RaceHorse extends Horse{
+    constructor(name, age, costToRent, saddle, racesWon){
+        super(name, age, costToRent, saddle);
+        this.racesWon = racesWon;
+    }
+
+    getHorseInfo(displayRaces){
+        if(displayRaces){
+            return "Lesson with: "+this.name+" (age: "+this.age+")\n\t"
+                +"Saddle: "+this.saddle.materialName+" (width: "+this.saddle.width+"cm)\n\t"
+                +"Races Won: "+this.racesWon;
+        }else{
+            super.getHorseInfo();
+        }
+    }
+
+    getLessonCost(){
+        if(this.racesWon>=2){
+            if(this.racesWon >= 3 || this.age < 3){
+                return "\t Cost of a lesson: "+((this.costToRent+this.saddle.cost)*1.33*this.racesWon);
+            }
+        }
+
+        return super.getLessonCost();
+    }
+}
+```
+
+</details>
+
+<details><summary><h7>Loops<h7></summary>
+
+
+
+</details>
 
 ***
 </details>
