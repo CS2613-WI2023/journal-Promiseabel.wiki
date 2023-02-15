@@ -21,8 +21,11 @@ With JavaScipt having the ability to change HTML/CSS functionalities within its 
 
 <details><summary><h2>Syntax & Semantics<h2></summary>
 
-For Each Javascript Statement there must be a semi-colon ```;``` at the end so the program knows to execute it.
+> ### Basics
+>> For Each Javascript Statement there must be a semi-colon ```;``` at the end so the program knows to execute it.
 
+
+***
 </details>
 
 <details><summary><h2>Supported Paradigms<h2></summary>
@@ -43,3 +46,4 @@ For Each Javascript Statement there must be a semi-colon ```;``` at the end so t
 
 </details>
 
+> 
