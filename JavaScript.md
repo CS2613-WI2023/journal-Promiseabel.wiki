@@ -535,6 +535,4 @@ All-in-All Javascript is a great and highly important language especially with w
 
 </details>
 
-***
-
 </details>
