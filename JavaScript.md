@@ -318,7 +318,6 @@ async function f() {
   <img src="https://user-images.githubusercontent.com/64215912/219256278-fd946786-35b3-4abd-840e-6ae02ec289f8.png" />
 </p>
 
-
 </details>
 
 <details><summary><h2>Supported Paradigms<h2></summary>
@@ -420,6 +419,10 @@ It also has 8 data types which can be found in Data Types under Syntax & Semanti
 ***
 
 </details>
+
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/64215912/219256568-ea823b6f-e007-4b9e-a714-941bfb23a2d8.png" />
+</p>
 
 </details>
 
