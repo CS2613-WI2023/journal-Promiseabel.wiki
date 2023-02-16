@@ -363,13 +363,12 @@ Javascript uses a mix of both pass by Value and pass by Reference.
 
 JavaScript is a dynamically typed language, which means that the types of variables are determined at runtime rather than at compile-time.
 
-> Pass By Value - is used when dealing with primitive data types
-
-> Pass By Reference - is used when dealing with objects and arrays
+It also has 8 data types which can be found in Data Types under Syntax & Semantics
 
 ***
 
 </details>
+
 
 </details>
 
