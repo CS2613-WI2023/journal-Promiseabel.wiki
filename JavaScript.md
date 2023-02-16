@@ -501,8 +501,6 @@ The ```axios``` module (An HTTP Client) is used mainly for API calls
 
 [Structures](https://www.freecodecamp.org/news/data-structures-in-javascript-with-examples/)
 
-[]()
-
 ***
 
 </details>
@@ -511,8 +509,32 @@ The ```axios``` module (An HTTP Client) is used mainly for API calls
 
 <details><summary><h2>Under-The-Hood<h2></summary>
 
+<br>
 
+JavaScript is a scripting language as well as an interpreted language, there's an interpreter in the browser that reads over the JavaScript code, interprets each line, and runs it. Outside of a browser we have Node.js, which is an interpreter or execution environment for JavaScript .
+The garbage collection technique is a type of automatic memory management used by JavaScript to manage memory. A garbage collector's job is to keep track of memory usage, decide when a block of allocated memory is no longer required, and reclaim it. But us as users do not have direct access to memory. Naturally, any thing you set are kept in memory and accessible, but that is all.
+
+Javascript can be included into any webpage or script written in another computer language, this is made possible because of its interoperability and how it can seamlessly integrate with other programming languages.
+
+All-in-All Javascript is a great and highly important language especially with web development. Because of its speed, simplicity, versatility and popularity many developers dive into this scripting language. However, on the other hand, it is not that secure as it can be viewed by the user and can cause threats/vulnerabilities. Also oddly enough, even though it is very popular, not all browsers handle JavaScript the same and can leave for inconsistencies in a webpage on different browsers.
+
+<details><summary><h7>References<h7></summary>
+
+<br>
+
+[Interpreted Language](https://web.stanford.edu/class/cs98si/slides/overview.html#:~:text=In%20contrast%2C%20JavaScript%20has%20no,it%20is%20about%20to%20run.)
+
+[Scripting Language](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/First_steps/What_is_JavaScript)
+
+[Memory Management](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Memory_Management)
+
+[Interoperability](https://codeinstitute.net/global/blog/advantages-of-javascript/)
+
+[Pros&Cons](https://data-flair.training/blogs/advantages-disadvantages-javascript/)
+***
 
 </details>
 
-> 
+***
+
+</details>
