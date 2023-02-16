@@ -577,7 +577,10 @@ All-in-All Javascript is a great and highly important language especially with w
 
 </details>
 
-***
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/64215912/219256882-6cce49ef-61a9-44cd-9235-79384ed31a58.png" />
+</p>
 
+***
 
 </details>
