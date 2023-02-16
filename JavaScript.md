@@ -172,11 +172,14 @@ class Horse{
 ***
 </details>
 
-<details><summary><h7>Inheritance<h7></summary>
+<details><summary><h7>Inheritance/Polymorphism<h7></summary>
 
 <br>
 
-Inheritance in JavaScript is also done simply with the extend call. Check the following example that's in object/classes code block
+Inheritance in JavaScript is also done simply with the ```extend``` call. Check the following example that's in object/classes code block
+
+Meanwhile, Polymorphism is done by overriding a parent method with your own(with the same method name) in the child class. Done by the 2 non constructor methods below
+
 ```js
 class RaceHorse extends Horse{
     constructor(name, age, costToRent, saddle, racesWon){
@@ -315,11 +318,37 @@ async function f() {
 
 <details><summary><h2>Supported Paradigms<h2></summary>
 
-<details><summary><h7>Abstraction of the Fundamental Elements<h7></summary>
+<details><summary><h7>Concepts<h7></summary>
 
 <br>
 
-Object-oriented programming in JavaScript has been abstracted through the use of classes, which provide a more structured and familiar syntax for creating and working with objects. These objects, along with arrays are easily manipulated by functions. Functions also have been abstracted by mechanisms to provide a concise syntax for defining themselves. Variable declaration keywords like 'let' and 'const' also provides new ways to manipulate arrays and objects within a function's scope.
+**Encapsulation** is the process of hiding and securing the properties of objects. Javascript supports this as direct access to properties within functions is not possible, we need to provide methods to access/mutate the data.
+
+```js
+function Librarian(val){
+    var name = val;
+    var publicApi = {
+        setName: function (val){
+            name = val;
+        },
+        getName: function (){
+            return name;
+        }
+    }
+    
+    return publicApi;
+}
+var librarian = new Librarian("Judy");
+librarian.setName("Macy");
+console.log(librarian.getName());   output: Macy
+console.log(librarian.name);        output: undefined
+```
+
+**Abstraction**: Object-oriented programming in JavaScript has been abstracted through the use of classes, which provide a more structured and familiar syntax for creating and working with objects. These objects, along with arrays are easily manipulated by functions. Functions also have been abstracted by mechanisms to provide a concise syntax for defining themselves. Variable declaration keywords like 'let' and 'const' also provides new ways to manipulate arrays and objects within a function's scope.
+
+**Inheritance**: A process by which child objects inherit the properties of the parent object. It is automatically built into each object but can be directed from a child to a parent of your choosing using the keyword ```extend```. Check the Inheritance example under Syntax & Semantics for an example.
+
+**Polymorphism**: Objects are created to share and override aspects from their parent objects. This can be done by manually recreating a parent method within the child class and modifying it in whichever way. Check the Polymorphism example under Syntax & Semantics for an example.
 
 ***
 
@@ -373,7 +402,9 @@ It also has 8 data types which can be found in Data Types under Syntax & Semanti
 
 <br>
 
-[Abstraction of the Fundamental Elements](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Building_blocks)
+[Concepts](tps://medium.com/codex/oop-in-javascript-encapsulation-inheritance-polymorphism-abstraction-and-association-2cbcd93bbb4f)
+
+[Building Blocks](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Building_blocks)
 
 [Programming Paradigm](https://javascript.plainenglish.io/what-are-javascript-programming-paradigms-3ef0f576dfdb)
 
