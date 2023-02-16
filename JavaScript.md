@@ -303,9 +303,11 @@ async function f() {
 [W3Schools](https://www.w3schools.com/js/default.asp)
 > Used throughout this section
 
-[Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)
+[Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise) and
 [Async/Await](https://javascript.info/async-await)
 >References for the Asynchronous subsection
+
+***
 
 </details>
 
@@ -313,7 +315,61 @@ async function f() {
 
 <details><summary><h2>Supported Paradigms<h2></summary>
 
+<details><summary><h7>Abstraction of the Fundamental Elements<h7></summary>
 
+<br>
+
+Object-oriented programming in JavaScript has been abstracted through the use of classes, which provide a more structured and familiar syntax for creating and working with objects. These objects, along with arrays are easily manipulated by functions. Functions also have been abstracted by mechanisms to provide a concise syntax for defining themselves. Variable declaration keywords like 'let' and 'const' also provides new ways to manipulate arrays and objects within a function's scope.
+
+***
+
+</details>
+
+<details><summary><h7>Programming Paradigm<h7></summary>
+
+<br>
+
+Javascript supports object-oriented, functional, logical, and procedural programming. It can also be used declaratively and/or imperatively.
+
+> Object-Oriented Programming is Supported due to its class/object syntax
+
+> Functional/Declarative Programming as you can write/use functions and it also provides built-in functions
+
+> Logical Programming due to its use of logical expressions making it possible
+
+> Procedural/Imperative Programming as you can manually control the flow of the program using loop and conditional statements
+
+***
+
+</details>
+
+<details><summary><h7>Pass by Value/Reference<h7></summary>
+
+<br>
+
+Javascript uses a mix of both pass by Value and pass by Reference.
+
+> Pass By Value - is used when dealing with primitive data types
+
+> Pass By Reference - is used when dealing with objects and arrays
+
+***
+
+</details>
+
+<details><summary><h7>Types<h7></summary>
+
+<br>
+
+JavaScript is a dynamically typed language, which means that the types of variables are determined at runtime rather than at compile-time.
+
+> Pass By Value - is used when dealing with primitive data types
+
+> Pass By Reference - is used when dealing with objects and arrays
+
+***
+
+</details>
 
 </details>
 
