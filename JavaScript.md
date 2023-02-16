@@ -544,6 +544,10 @@ The ```axios``` module (An HTTP Client) is used mainly for API calls
 
 </details>
 
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/64215912/219256716-7086b3f9-a842-415a-979e-5f02d5f264d6.png" />
+</p>
+
 </details>
 
 <details><summary><h2>Under-The-Hood<h2></summary>
