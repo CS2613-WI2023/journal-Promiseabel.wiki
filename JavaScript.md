@@ -369,12 +369,143 @@ It also has 8 data types which can be found in Data Types under Syntax & Semanti
 
 </details>
 
+<details><summary><h7>References<h7></summary>
+
+<br>
+
+[Abstraction of the Fundamental Elements](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Building_blocks)
+
+[Programming Paradigm](https://javascript.plainenglish.io/what-are-javascript-programming-paradigms-3ef0f576dfdb)
+
+[Pass by Value/Reference](https://medium.com/nodesimplified/javascript-pass-by-value-and-pass-by-reference-in-javascript-fcf10305aa9c#:~:text=Javascript%20always%20pass%20by%20value,primitive%20(String%20or%20number).&text=However%2C%20when%20a%20variable%20refers,the%20reference%20to%20the%20object.)
+
+[Types](https://www.w3schools.com/js/js_datatypes.asp)
+
+***
+
+</details>
 
 </details>
 
 <details><summary><h2>Data Structures and Libraries<h2></summary>
 
+<details><summary><h7>Structures<h7></summary>
 
+<br>
+
+There are many data structures that can be implemented in Javascript. Like: Arrays, Objects (hash tables), Stacks, Queues, Linked lists, Trees and Graphs.
+
+But i'll only go in-depth about arrays and objects.
+
+Arrays:
+
+An array is a collection of items stored at contiguous memory locations. The length property of an array is defined as the number of elements it contains. We can store values of any type in the same array and the length of it can be dynamic.
+
+```js
+//Example of an array
+const arr = ['store', 1, 'whatever', 2, 'you want', 3]; //Length is 6
+```
+
+Objects: 
+
+In JavaScript, an object is a collection of key-value pairs. Also known as a dictionary,map or hash table in other languages. Objects can store both properties(values) and methods(functions). 
+
+```js
+//An example of an Object
+let obj = {
+    prop1: "I'm",
+    prop2: "an",
+    prop3: "object"
+}
+
+obj = {
+    prop1: "Hello!",
+    prop3: function() {console.log("I'm a property dude!")
+}
+
+//To access Properties
+
+console.log(obj.prop1) // "Hello!"
+console.log(obj["prop1"]) // "Hello!"
+
+//To access Methods
+obj.prop3() // "I'm a property dude!"
+```
+
+***
+
+</details>
+
+<details><summary><h7>Libraries<h7></summary>
+
+<br>
+
+Some Libraries I used in class were ```prompt-sync```, ```fs``` and ```axios```.
+
+```js
+//To import them into your file
+
+const prompt = require("prompt-sync")();
+const fs = require("fs");
+const axios = require("axios");
+```
+
+The ```prompt-sync``` module is used mainly for receiving inputs from the console from a user.
+
+```js
+//Can be used like so
+var passage = prompt("Input a passage: ");
+```
+
+The ```fs``` module is used mainly for file reading.
+
+```js
+//Can be used like so
+const data = fs.readFileSync('LanguageOptions.txt', 'utf8');
+//A synchronous way of fully reading a file 
+```
+
+The ```axios``` module (An HTTP Client) is used mainly for API calls
+
+```js
+//Can be used like so
+    const encodedParams = new URLSearchParams();
+    encodedParams.append("target-parameter", passage);
+    
+    const options = {
+        method: 'POST',
+        url: 'url-needed-for-connection',
+        headers: {
+          'content-type': 'application-content-type',
+          'Accept-Encoding': 'application-encoding',
+          'X-RapidAPI-Key': 'your-api-key',
+          'X-RapidAPI-Host': 'host'
+        },
+        data: encodedParams
+      };
+    
+    return axios.request(options).then(function (response) {
+      console.log(response.data.);
+    }).catch(function (error) {
+        console.error(error);
+    });
+```
+
+***
+
+</details>
+
+<details><summary><h7>References<h7></summary>
+
+<br>
+
+[Structures](https://www.freecodecamp.org/news/data-structures-in-javascript-with-examples/)
+
+[]()
+
+***
+
+</details>
 
 </details>
 
