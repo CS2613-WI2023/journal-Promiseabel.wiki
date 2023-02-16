@@ -543,7 +543,7 @@ The ```axios``` module (An HTTP Client) is used mainly for API calls
 <br>
 
 JavaScript is a scripting language as well as an interpreted language, there's an interpreter in the browser that reads over the JavaScript code, interprets each line, and runs it. Outside of a browser we have Node.js, which is an interpreter or execution environment for JavaScript .
-The garbage collection technique is a type of automatic memory management used by JavaScript to manage memory. A garbage collector's job is to keep track of memory usage, decide when a block of allocated memory is no longer required, and reclaim it. But us as users do not have direct access to memory. Naturally, any thing you set are kept in memory and accessible, but that is all.
+The garbage collection technique is a type of automatic memory management used by JavaScript to manage memory. A garbage collector's job is to keep track of memory usage, decide when a block of allocated memory is no longer required, and reclaim it. But us as users do not have direct access to memory. Naturally, any thing set is kept in memory and accessible, but that is all.
 
 Javascript can be included into any webpage or script written in another computer language, this is made possible because of its interoperability and how it can seamlessly integrate with other programming languages.
 
