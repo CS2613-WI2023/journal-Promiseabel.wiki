@@ -402,7 +402,7 @@ It also has 8 data types which can be found in Data Types under Syntax & Semanti
 
 <br>
 
-[Concepts](tps://medium.com/codex/oop-in-javascript-encapsulation-inheritance-polymorphism-abstraction-and-association-2cbcd93bbb4f)
+[Concepts](https://medium.com/codex/oop-in-javascript-encapsulation-inheritance-polymorphism-abstraction-and-association-2cbcd93bbb4f)
 
 [Building Blocks](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Building_blocks)
 
