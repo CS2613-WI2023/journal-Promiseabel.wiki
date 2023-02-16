@@ -531,8 +531,10 @@ All-in-All Javascript is a great and highly important language especially with w
 [Interoperability](https://codeinstitute.net/global/blog/advantages-of-javascript/)
 
 [Pros&Cons](https://data-flair.training/blogs/advantages-disadvantages-javascript/)
-***
 
 </details>
+
+***
+
 
 </details>
