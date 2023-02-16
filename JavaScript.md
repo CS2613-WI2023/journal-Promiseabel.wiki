@@ -21,6 +21,9 @@ With JavaScipt having the ability to change HTML/CSS functionalities within its 
 
 <details><summary><h2>Syntax & Semantics<h2></summary>
 
+![image](https://user-images.githubusercontent.com/64215912/219256278-fd946786-35b3-4abd-840e-6ae02ec289f8.png)
+
+
 <details><summary><h7>Variables<h7></summary>
 <br>
 For Each Javascript Statement there must be a semi-colon ```;``` at the end so the program knows to execute it.
