@@ -6,16 +6,13 @@
   <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTsIR5dAMleZ7osEjN5AuVSAXMlY1Oc4yFaWDT1GbpEUeH7uYc0P12F0V8XX-V9RbDAyuo&usqp=CAU" />
 </p>
 
-***
-
 <p align="center">
 <b><i>Racket</i></b> is a programming language with multiple paradigms, designed for general-purpose use. It comes as a multi-platform distribution that includes not only the Racket language and compiler, but also a vast standard library, an IDE, development tools, and a range of supplementary languages.
 </p>
 
+***
 
-<p align="center">
-  <img src="https://user-images.githubusercontent.com/64215912/219144760-49d0a9bf-b2d0-4d55-b66d-a26a47d4a7c1.png" />
-</p>
+
 
 <details><summary><h2>Syntax & Semantics<h2></summary>
 
