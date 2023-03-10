@@ -9,9 +9,7 @@
 ***
 
 <p align="center">
-Along with HTML and CSS, <b><i>JavaScript</i></b> is one of the 3 languages all Web Developers must learn.
-All 3 languages have control over parts of a web page.
-With JavaScipt having the ability to change HTML/CSS functionalities within its statements.
+<b><i>Racket</i></b> is a programming language with multiple paradigms, designed for general-purpose use. It comes as a multi-platform distribution that includes not only the Racket language and compiler, but also a vast standard library, an IDE, development tools, and a range of supplementary languages.
 </p>
 
 
