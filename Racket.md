@@ -310,7 +310,7 @@ async function f() {
 </details>
 
 <p align="center">
-  <img src="https://user-images.githubusercontent.com/64215912/219256278-fd946786-35b3-4abd-840e-6ae02ec289f8.png" />
+  <img src="https://www.bookmyessay.com/wp-content/uploads/2018/04/Racket-Programming-.png" />
 </p>
 
 </details>
