@@ -16,6 +16,28 @@
 
 <details><summary><h2>Syntax & Semantics<h2></summary>
 
+A program in Racket consists of at least one of these
+```
+
+
+efinition |   | = |   | (define (name variable variable ...) expr)
+-- | -- | -- | -- | --
+  |   | \| |   | (define name expr)
+  |   | \| |   | (define name (lambda (variable variable ...) expr))
+  |   | \| |   | (define-struct name (name ...))
+
+efinition	 	=	 	([define](https://docs.racket-lang.org/htdp-langs/beginner.html#%28form._%28%28lib._lang%2Fhtdp-beginner..rkt%29._define%29%29) (name variable variable ...) expr)
+ 	 	|	 	([define](https://docs.racket-lang.org/htdp-langs/beginner.html#%28form._%28%28lib._lang%2Fhtdp-beginner..rkt%29._define%29%29) name expr)
+ 	 	|	 	([define](https://docs.racket-lang.org/htdp-langs/beginner.html#%28form._%28%28lib._lang%2Fhtdp-beginner..rkt%29._define%29%29) name ([lambda](https://docs.racket-lang.org/htdp-langs/beginner.html#%28form._%28%28lib._lang%2Fhtdp-beginner..rkt%29._lambda%29%29) (variable variable ...) expr))
+ 	 	|	 	([define-struct](https://docs.racket-lang.org/htdp-langs/beginner.html#%28form._%28%28lib._lang%2Fhtdp-beginner..rkt%29._define-struct%29%29) name (name ...))
+```
+
+<details><summary><h7>Functions<h7></summary>
+
+
+
+</details>
+
 
 <details><summary><h7>References<h7></summary>
 
