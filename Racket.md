@@ -17,7 +17,9 @@
 <details><summary><h2>Syntax & Semantics<h2></summary>
 
 <details><summary><h7>Program<h7></summary>
+
 A program in Racket consists of at least one of these
+
 ```racket
 definition =  (define (name variable variable ...) expr)
            |  (define name expr)
@@ -26,7 +28,7 @@ definition =  (define (name variable variable ...) expr)
 
 ```
 
-```
+```racket
 expr = (name expr expr ...)
      | (cond [expr expr] ... [expr expr])
      | (cond [expr expr] ... [else expr])
@@ -42,7 +44,7 @@ expr = (name expr expr ...)
      | character
 ```
 
-```
+```racket
 test-case  = (check-expect expr expr)
              | (check-random expr expr)
              | (check-within expr expr expr)
@@ -53,7 +55,7 @@ test-case  = (check-expect expr expr)
              | (check-error expr)
 ```
 
-```
+```r
 library-require = (require string)
                 | (require (lib string string ...))
                 | (require (planet string package))
