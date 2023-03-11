@@ -83,7 +83,7 @@ package = (string string number number)
 <br>
 In function calls, the function appearing immediately after the open parenthesis can be any function defined with define or define-struct or any one of the pre-defined functions.
 
-<br>**Define**
+<br>**define**
 ```
 (define (name arg arg ...) expression)
 ;or
@@ -93,10 +93,13 @@ In function calls, the function appearing immediately after the open parenthesis
 ```
 
 **define-struct**
-
+Used to making datatypes
+```
+(define-struct structure-name (field-name ...))
+;To call the structure
+(make-'structure-name' expression expression ...)
 ```
 
-```
 </details>
 
 
