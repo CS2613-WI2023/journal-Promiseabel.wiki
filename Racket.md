@@ -17,13 +17,11 @@
 <details><summary><h2>Syntax & Semantics<h2></summary>
 
 A program in Racket consists of at least one of these
-```
-
-
+```racket
 definition =  (define (name variable variable ...) expr)
-  | (define name expr)
-  | (define name (lambda (variable variable ...) expr))
-  | (define-struct name (name ...))
+           |  (define name expr)
+           |  (define name (lambda (variable variable ...) expr))
+           |  (define-struct name (name ...))
 
 ```
 
