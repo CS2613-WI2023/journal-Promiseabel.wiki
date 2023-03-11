@@ -33,99 +33,8 @@
 
 <details><summary><h2>Supported Paradigms<h2></summary>
 
-<details><summary><h7>Concepts<h7></summary>
-
-<br>
-
-**Encapsulation** is the process of hiding and securing the properties of objects. Javascript supports this as direct access to properties within functions is not possible, we need to provide methods to access/mutate the data.
-
-```js
-function Librarian(val){
-    var name = val;
-    var publicApi = {
-        setName: function (val){
-            name = val;
-        },
-        getName: function (){
-            return name;
-        }
-    }
-    
-    return publicApi;
-}
-var librarian = new Librarian("Judy");
-librarian.setName("Macy");
-console.log(librarian.getName());   output: Macy
-console.log(librarian.name);        output: undefined
-```
-
-**Abstraction**: Object-oriented programming in JavaScript has been abstracted through the use of classes, which provide a more structured and familiar syntax for creating and working with objects. These objects, along with arrays are easily manipulated by functions. Functions also have been abstracted by mechanisms to provide a concise syntax for defining themselves. Variable declaration keywords like 'let' and 'const' also provides new ways to manipulate arrays and objects within a function's scope.
-
-**Inheritance**: A process by which child objects inherit the properties of the parent object. It is automatically built into each object but can be directed from a child to a parent of your choosing using the keyword ```extend```. Check the Inheritance example under Syntax & Semantics for an example.
-
-**Polymorphism**: Objects are created to share and override aspects from their parent objects. This can be done by manually recreating a parent method within the child class and modifying it in whichever way. Check the Polymorphism example under Syntax & Semantics for an example.
-
-***
-
-</details>
-
-<details><summary><h7>Programming Paradigm<h7></summary>
-
-<br>
-
-Javascript supports object-oriented, functional, logical, and procedural programming. It can also be used declaratively and/or imperatively.
-
-> Object-Oriented Programming is Supported due to its class/object syntax
-
-> Functional/Declarative Programming as you can write/use functions and it also provides built-in functions
-
-> Logical Programming due to its use of logical expressions making it possible
-
-> Procedural/Imperative Programming as you can manually control the flow of the program using loop and conditional statements
-
-***
-
-</details>
-
-<details><summary><h7>Pass by Value/Reference<h7></summary>
-
-<br>
-
-Javascript uses a mix of both pass by Value and pass by Reference.
-
-> Pass By Value - is used when dealing with primitive data types
-
-> Pass By Reference - is used when dealing with objects and arrays
-
-***
-
-</details>
-
-<details><summary><h7>Types<h7></summary>
-
-<br>
-
-JavaScript is a dynamically typed language, which means that the types of variables are determined at runtime rather than at compile-time.
-
-It also has 8 data types which can be found in Data Types under Syntax & Semantics
-
-***
-
-</details>
 
 <details><summary><h7>References<h7></summary>
-
-<br>
-
-[Concepts](https://medium.com/codex/oop-in-javascript-encapsulation-inheritance-polymorphism-abstraction-and-association-2cbcd93bbb4f)
-
-[Building Blocks](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Building_blocks)
-
-[Programming Paradigm](https://javascript.plainenglish.io/what-are-javascript-programming-paradigms-3ef0f576dfdb)
-
-[Pass by Value/Reference](https://medium.com/nodesimplified/javascript-pass-by-value-and-pass-by-reference-in-javascript-fcf10305aa9c#:~:text=Javascript%20always%20pass%20by%20value,primitive%20(String%20or%20number).&text=However%2C%20when%20a%20variable%20refers,the%20reference%20to%20the%20object.)
-
-[Types](https://www.w3schools.com/js/js_datatypes.asp)
 
 ***
 
@@ -139,117 +48,7 @@ It also has 8 data types which can be found in Data Types under Syntax & Semanti
 
 <details><summary><h2>Data Structures and Libraries<h2></summary>
 
-<details><summary><h7>Structures<h7></summary>
-
-<br>
-
-There are many data structures that can be implemented in Javascript. Like: Arrays, Objects (hash tables), Stacks, Queues, Linked lists, Trees and Graphs.
-
-But i'll only go in-depth about arrays and objects.
-
-Arrays:
-
-An array is a collection of items stored at contiguous memory locations. The length property of an array is defined as the number of elements it contains. We can store values of any type in the same array and the length of it can be dynamic.
-
-```js
-//Example of an array
-const arr = ['store', 1, 'whatever', 2, 'you want', 3]; //Length is 6
-```
-
-Objects: 
-
-In JavaScript, an object is a collection of key-value pairs. Also known as a dictionary,map or hash table in other languages. Objects can store both properties(values) and methods(functions). 
-
-```js
-//An example of an Object
-let obj = {
-    prop1: "I'm",
-    prop2: "an",
-    prop3: "object"
-}
-
-obj = {
-    prop1: "Hello!",
-    prop3: function() {console.log("I'm a property dude!")
-}
-
-//To access Properties
-
-console.log(obj.prop1) // "Hello!"
-console.log(obj["prop1"]) // "Hello!"
-
-//To access Methods
-obj.prop3() // "I'm a property dude!"
-```
-
-***
-
-</details>
-
-<details><summary><h7>Libraries<h7></summary>
-
-<br>
-
-Some Libraries I used in class were ```prompt-sync```, ```fs``` and ```axios```.
-
-```js
-//To import them into your file
-
-const prompt = require("prompt-sync")();
-const fs = require("fs");
-const axios = require("axios");
-```
-
-The ```prompt-sync``` module is used mainly for receiving inputs from the console from a user.
-
-```js
-//Can be used like so
-var passage = prompt("Input a passage: ");
-```
-
-The ```fs``` module is used mainly for file reading.
-
-```js
-//Can be used like so
-const data = fs.readFileSync('LanguageOptions.txt', 'utf8');
-//A synchronous way of fully reading a file 
-```
-
-The ```axios``` module (An HTTP Client) is used mainly for API calls
-
-```js
-//Can be used like so
-    const encodedParams = new URLSearchParams();
-    encodedParams.append("target-parameter", passage);
-    
-    const options = {
-        method: 'POST',
-        url: 'url-needed-for-connection',
-        headers: {
-          'content-type': 'application-content-type',
-          'Accept-Encoding': 'application-encoding',
-          'X-RapidAPI-Key': 'your-api-key',
-          'X-RapidAPI-Host': 'host'
-        },
-        data: encodedParams
-      };
-    
-    return axios.request(options).then(function (response) {
-      console.log(response.data.);
-    }).catch(function (error) {
-        console.error(error);
-    });
-```
-
-***
-
-</details>
-
 <details><summary><h7>References<h7></summary>
-
-<br>
-
-[Structures](https://www.freecodecamp.org/news/data-structures-in-javascript-with-examples/)
 
 ***
 
@@ -263,33 +62,12 @@ The ```axios``` module (An HTTP Client) is used mainly for API calls
 
 <details><summary><h2>Under-The-Hood<h2></summary>
 
-<br>
-
-JavaScript is a scripting language as well as an interpreted language, there's an interpreter in the browser that reads over the JavaScript code, interprets each line, and runs it. Outside of a browser we have Node.js, which is an interpreter or execution environment for JavaScript .
-The garbage collection technique is a type of automatic memory management used by JavaScript to manage memory. A garbage collector's job is to keep track of memory usage, decide when a block of allocated memory is no longer required, and reclaim it. But us as users do not have direct access to memory. Naturally, any thing set is kept in memory and accessible, but that is all.
-
-Javascript can be included into any webpage or script written in another computer language, this is made possible because of its interoperability and how it can seamlessly integrate with other programming languages.
-
-All-in-All Javascript is a great and highly important language especially with web development. Because of its speed, simplicity, versatility and popularity many developers dive into this scripting language. However, on the other hand, it is not that secure as it can be viewed by the user and can cause threats/vulnerabilities. Also oddly enough, even though it is very popular, not all browsers handle JavaScript the same and can leave for inconsistencies in a webpage on different browsers.
-
 <details><summary><h7>References<h7></summary>
-
-<br>
-
-[Interpreted Language](https://web.stanford.edu/class/cs98si/slides/overview.html#:~:text=In%20contrast%2C%20JavaScript%20has%20no,it%20is%20about%20to%20run.)
-
-[Scripting Language](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/First_steps/What_is_JavaScript)
-
-[Memory Management](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Memory_Management)
-
-[Interoperability](https://codeinstitute.net/global/blog/advantages-of-javascript/)
-
-[Pros&Cons](https://data-flair.training/blogs/advantages-disadvantages-javascript/)
 
 </details>
 
 <p align="center">
-  <img src="https://user-images.githubusercontent.com/64215912/219256882-6cce49ef-61a9-44cd-9235-79384ed31a58.png" />
+  <img src="https://fossbytes.com/wp-content/uploads/2015/06/racket-language-1-7281-1200x720.jpg" />
 </p>
 
 ***
