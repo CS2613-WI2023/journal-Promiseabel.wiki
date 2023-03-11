@@ -93,7 +93,7 @@ In function calls, the function appearing immediately after the open parenthesis
 ```
 
 **define-struct**
-Used to making datatypes
+<br>Used to making datatypes
 ```
 (define-struct structure-name (field-name ...))
 ;To call the structure
