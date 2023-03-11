@@ -18,6 +18,7 @@
 
 <details><summary><h7>Program<h7></summary>
 
+<br>
 A program in Racket consists of at least one of these
 
 ```
