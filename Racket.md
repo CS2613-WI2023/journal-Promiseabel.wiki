@@ -83,13 +83,19 @@ package = (string string number number)
 <br>
 In function calls, the function appearing immediately after the open parenthesis can be any function defined with define or define-struct or any one of the pre-defined functions.
 
-Define
+<br>**Define**
 ```
 (define (name arg arg ...) expression)
 ;or
 (define name expression)
 ;or
 (define name (lambda (variable variable ...) expression))
+```
+
+**define-struct**
+
+```
+
 ```
 </details>
 
