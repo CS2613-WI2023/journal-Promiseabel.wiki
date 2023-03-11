@@ -25,6 +25,22 @@ definition =  (define (name variable variable ...) expr)
 
 ```
 
+```
+expr = (name expr expr ...)
+     | (cond [expr expr] ... [expr expr])
+     | (cond [expr expr] ... [else expr])
+     | (if expr expr expr)
+     | (and expr expr expr ...)
+     | (or expr expr expr ...)
+     | name
+     | ’name
+     | ’()
+     | number
+     | boolean
+     | string
+     | character
+```
+
 <details><summary><h7>Functions<h7></summary>
 
 
