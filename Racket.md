@@ -20,7 +20,7 @@
 
 A program in Racket consists of at least one of these
 
-```racket
+```r
 definition =  (define (name variable variable ...) expr)
            |  (define name expr)
            |  (define name (lambda (variable variable ...) expr))
@@ -28,7 +28,7 @@ definition =  (define (name variable variable ...) expr)
 
 ```
 
-```racket
+```r
 expr = (name expr expr ...)
      | (cond [expr expr] ... [expr expr])
      | (cond [expr expr] ... [else expr])
@@ -44,7 +44,7 @@ expr = (name expr expr ...)
      | character
 ```
 
-```racket
+```r
 test-case  = (check-expect expr expr)
              | (check-random expr expr)
              | (check-within expr expr expr)
