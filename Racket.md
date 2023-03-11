@@ -80,7 +80,7 @@ package = (string string number number)
 
 <details><summary><h7>Functions<h7></summary>
 
-
+In [function calls](https://docs.racket-lang.org/htdp-langs/beginner.html#%28part._beginner-syntax%29), the function appearing immediately after the open parenthesis can be any functions [define](https://docs.racket-lang.org/htdp-langs/beginner.html#%28form._%28%28lib._lang%2Fhtdp-beginner..rkt%29._define%29%29)d with define or [define-struct](https://docs.racket-lang.org/htdp-langs/beginner.html#%28form._%28%28lib._lang%2Fhtdp-beginner..rkt%29._define-struct%29%29), or any one of the [pre-defined functions](https://docs.racket-lang.org/htdp-langs/beginner.html#%28part._beginner-pre-defined%29).
 
 </details>
 
