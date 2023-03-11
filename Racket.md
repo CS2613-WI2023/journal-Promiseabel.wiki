@@ -51,9 +51,9 @@ expr = (name expr expr ...)
 
 ```
 
-A ```number``` is a number such as ```123```, ```3/2```, or ```5.5```.
-<br>A ```boolean``` is one of: ```#true``` or ```#false```. Alternative spellings for the ```#true``` constant are ```#t```, ```true```, and ```#T```. Similarly, ```#f```, ```false```, or ```#F``` are also recognized as ```#false```.
-<br>A ```symbol``` is a quote character followed by a name. A symbol is a value, just like ```42```, ```'()```, or ```#false```.
+A **_number_** is a number such as ```123```, ```3/2```, or ```5.5```.
+<br>A _boolean_ is one of: ```#true``` or ```#false```. Alternative spellings for the ```#true``` constant are ```#t```, ```true```, and ```#T```. Similarly, ```#f```, ```false```, or ```#F``` are also recognized as ```#false```.
+<br>A _symbol_ is a quote character followed by a name. A symbol is a value, just like ```42```, ```'()```, or ```#false```.
 <br>A ```string``` is a sequence of characters enclosed by a pair of ". Unlike symbols, strings may be split into characters and manipulated by a variety of functions. For example, ```"abcdef"```, ```"This is a string"```, and ```"This is a string with \" inside"``` are all strings.
 <br>A ```character``` begins with ```#\``` and has the name of the character. For example, ```#\a```, ```#\b```, and ```#\space``` are characters.
 
