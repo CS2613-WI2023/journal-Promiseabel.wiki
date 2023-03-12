@@ -16,7 +16,7 @@
 
 <details><summary><h2>Syntax & Semantics<h2></summary>
 
-<details><summary><a href="https://docs.racket-lang.org/htdp-langs/beginner.html"><h7>Program<h7></a></summary>
+<details><summary><h7>Program<h7></summary>
 
 <br>
 A program in Racket consists of at least one of these
@@ -359,8 +359,28 @@ _Much like the if functionality, but provides more functionality by having more 
 
 References for more information regarding this section's points
 
-[Prog]
+[Racket-Lang Beginner](https://docs.racket-lang.org/htdp-langs/beginner.html)
+> Program
 
+[Syntax/Semantics](https://cs.uwaterloo.ca/~plragde/flane/FICS/Syntax_and_semantics.html)
+> Functions
+
+[Datatypes](https://docs.racket-lang.org/guide/datatypes.html)
+> Datatypes
+
+[Let](https://docs.racket-lang.org/reference/let.html)
+[Set](https://docs.racket-lang.org/reference/set_.html)
+> Binding
+
+[Numbers](https://docs.racket-lang.org/htdp-langs/beginner.html#%28part._htdp-beginner._.Numbers__.Integers__.Rationals__.Reals__.Complex__.Exacts__.Inexacts%29)
+> Operators
+
+[If](https://docs.racket-lang.org/reference/if.html)
+> Conditional Statements
+
+[For](https://docs.racket-lang.org/reference/for.html#%28form._%28%28lib._racket%2Fprivate%2Fbase..rkt%29._for%29%29)
+[Recursion](https://beautifulracket.com/explainer/recursion.html)
+> Iterational Statements
 ***
 
 </details>
