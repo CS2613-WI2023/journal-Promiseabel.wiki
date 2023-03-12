@@ -208,6 +208,13 @@ Using the `let` expression lets you create local bindings
 ```
 
 Also using the `define` expression lets you create global bindings. _Defined under functions_
+<br>To redefine or set them to a new value you need to use the `set!` functionality
+```
+> (define x 12)
+> (set! x (add1 x))
+> x
+13
+```
 </details>
 
 <details><summary><h7>Operators<h7></summary>
