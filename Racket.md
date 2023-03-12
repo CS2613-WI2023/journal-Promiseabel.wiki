@@ -353,6 +353,14 @@ _Much like the if functionality, but provides more functionality by having more 
 
 </details>
 
+<details><summary><h7>Closer Look<h7></summary>
+
+One of the unique aspects of Racket is its macro system, which allows users to define their own syntactic forms that are integrated into the language's syntax. This can be extremely powerful for creating domain-specific languages or for extending the language in novel ways. Another handy aspect of Racket is its support for functional programming. Racket provides first-class functions, higher-order functions, and closures, which can make it easier to write concise and modular code. Racket also supports tail-call optimization, which allows for efficient recursion.
+
+However, some aspects of Racket can be easily abused, particularly its mutable variables and dynamic scoping. Racket provides mutable variables, but their use should be limited as much as possible, as mutable state can make code harder to reason about and more error-prone. Dynamic scoping can also make code harder to reason about, as the value of a variable can change depending on where the code is evaluated.
+
+</details>
+
 <details><summary><h7>References<h7></summary>
 
 <br>
@@ -381,6 +389,9 @@ References for more information regarding this section's points
 > Iterational Statements
 >> [For](https://docs.racket-lang.org/reference/for.html#%28form._%28%28lib._racket%2Fprivate%2Fbase..rkt%29._for%29%29) <br>
 >> [Recursion](https://beautifulracket.com/explainer/recursion.html)
+
+> Closer Look
+>> [Macros](https://docs.racket-lang.org/guide/macros.html)
 
 ***
 
