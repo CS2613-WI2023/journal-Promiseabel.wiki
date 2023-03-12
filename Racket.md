@@ -370,6 +370,7 @@ References for more information regarding this section's points
 
 > Binding
 >> [Let](https://docs.racket-lang.org/reference/let.html)
+
 >> [Set](https://docs.racket-lang.org/reference/set_.html)
 
 > Operators
@@ -380,6 +381,7 @@ References for more information regarding this section's points
 
 > Iterational Statements
 >> [For](https://docs.racket-lang.org/reference/for.html#%28form._%28%28lib._racket%2Fprivate%2Fbase..rkt%29._for%29%29)
+
 >> [Recursion](https://beautifulracket.com/explainer/recursion.html)
 
 ***
