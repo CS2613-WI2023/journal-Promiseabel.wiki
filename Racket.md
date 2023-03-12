@@ -370,7 +370,7 @@ References for more information regarding this section's points
 
 > Binding
 >> [Let](https://docs.racket-lang.org/reference/let.html)
-
+<br>
 >> [Set](https://docs.racket-lang.org/reference/set_.html)
 
 > Operators
