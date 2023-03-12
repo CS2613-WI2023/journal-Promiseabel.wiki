@@ -16,7 +16,7 @@
 
 <details><summary><h2>Syntax & Semantics<h2></summary>
 
-<details><summary><h7>Program<h7></summary>
+<details><summary><a href="https://docs.racket-lang.org/htdp-langs/beginner.html"><h7>Program<h7></a></summary>
 
 <br>
 A program in Racket consists of at least one of these
@@ -355,7 +355,11 @@ _Much like the if functionality, but provides more functionality by having more 
 
 <details><summary><h7>References<h7></summary>
 
+<br>
 
+References for more information regarding this section's points
+
+[Prog]
 
 ***
 
