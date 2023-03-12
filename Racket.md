@@ -102,6 +102,93 @@ In function calls, the function appearing immediately after the open parenthesis
 
 </details>
 
+<details><summary><h2>Data Types<h2></summary>
+
+Racket has 12 Datatypes
+1. Boolean 
+```
+> (boolean? #t)
+#t
+```
+2. Number
+```
+> 0.5
+0.5
+```
+3. Character 
+```js 
+> (integer->char 65)
+#\A
+```
+4. String
+``` 
+> "Apple"
+"Apple"
+```
+5. Bytes/Byte Strings
+```
+;A byte is an exact integer between 0 and 255, inclusive.
+> (byte? 0)
+#t
+
+;Byte String is a sequence of bytes instead of characters
+> #"Apple"
+#"Apple"
+> (bytes-ref #"Apple" 0)
+65
+``` 
+6. Symbol
+```
+> (symbol? 'a)
+#t
+``` 
+7. Keyword 
+```
+> (string->keyword "apple")
+'#:apple
+``` 
+8. Pairs/Lists
+```
+> (cons 1 2)
+'(1 . 2)
+
+;A list is a combination of pairs that creates a linked list.
+> (cons 0 (cons 1 (cons 2 null)))
+'(0 1 2)
+> (list 0 1 2)
+'(0 1 2)
+
+;null is also an empty list
+> null
+'()
+``` 
+9. Vectors 
+```
+> #("a" "b" "c")
+'#("a" "b" "c")
+```
+10. Hash Tables
+```
+> (define ht (make-hash))
+> (hash-set! ht "apple" '(red round))
+> (hash-set! ht "banana" '(yellow long))
+> (hash-ref ht "apple")
+'(red round)
+```
+11. Boxes
+```
+> (define b (box "apple"))
+> b
+'#&"apple"
+```
+12.Void/Undefined
+```
+> (void)
+> (void 1 2 3)
+> (list (void))
+'(#<void>)
+```
+</details>
 
 <details><summary><h7>References<h7></summary>
 
