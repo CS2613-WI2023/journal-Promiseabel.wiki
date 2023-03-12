@@ -407,36 +407,54 @@ References for more information regarding this section's points
 
 <details><summary><h2>Supported Paradigms<h2></summary>
 
+Programming techniques supported by the multi-paradigm language Racket include object-oriented, functional, logical, and procedural programming. It is a dynamically typed language that allows many types of polymorphism, including static and dynamic typing, but does not enable multiple inheritance.
+
+The fundamental building blocks of a programme in Racket are abstracted into expressions, which the interpreter evaluates to produce a value. Using control structures like conditionals, loops, and functions, these expressions can be coupled to create more sophisticated expressions and programmes. Hash tables, lists, vectors, sets, and other built-in data structures are all available in Racket.
+
+Both declarative and imperative programming idioms are supported by Racket. Declarative programming puts more emphasis on what the desired outcome is while imperative programming focuses on how to carry out a task. Both approaches are supported by Racket's support for functional programming and mutable variables.
+
+Racket uses the value method to pass parameters, but for non-primitive types, this results in a reference to the object. Because Racket offers both static and dynamic typing, programmers can select the one that best suits their needs. The language is mainly dynamically typed, though, so type verification happens during runtime rather than during compilation.
+
+Racket provides support for several types of polymorphism, including parametric polymorphism (also known as generics), ad-hoc polymorphism (also known as overloading), and subtype polymorphism (also known as inheritance). However, Racket does not support multiple inheritance, meaning that a class can only inherit from one superclass at a time.
+
+Overall, Racket is a flexible and powerful language that supports a range of programming styles and paradigms, making it well-suited for a wide variety of programming tasks.
 
 <details><summary><h7>References<h7></summary>
+
+>[Concepts](https://docs.racket-lang.org/racket-glossary/index.html)
 
 ***
 
 </details>
-
-<p align="center">
-  <img src="https://user-images.githubusercontent.com/64215912/219256568-ea823b6f-e007-4b9e-a714-941bfb23a2d8.png" />
-</p>
 
 </details>
 
 <details><summary><h2>Data Structures and Libraries<h2></summary>
 
-<details><summary><h7>References<h7></summary>
+<br>
 
-***
+Strings, lists, vectors, hash tables, and numbers (such as integers, rationals, and floating) are some of the built-in data types and structures in Racket. To develop complicated data structures and algorithms, these data kinds and structures can be combined and handled in a wide variety of ways.
+
+Racket contains a huge number of standard and customised libraries that offer additional functionality for things like file input/output, network programming, regular expressions, and more, in addition to the built-in data types and structures. These libraries offer pre-built modules and functions that you may use in your code, which can save you time and effort.
 
 </details>
-
-<p align="center">
-  <img src="https://user-images.githubusercontent.com/64215912/219256716-7086b3f9-a842-415a-979e-5f02d5f264d6.png" />
-</p>
 
 </details>
 
 <details><summary><h2>Under-The-Hood<h2></summary>
 
+Racket is a programming language that can be used to create more complex software projects or for scripting.
+
+According to the requirements of the developer, racket code can either be interpreted or compiled. DrRacket, the Racket interpreter, enables programmers to quickly test and experiment with their code, and the Racket compiler can produce machine code that is optimised for swift execution.
+
+The `raco exe` command, which creates standalone executables that may be launched on any system that supports the same operating system and CPU architecture, is one way that Racket enables creating executables.
+
+Garbage collection is used by Racket to automatically control memory use. The language does not give programmers direct access to memory.
+
 <details><summary><h7>References<h7></summary>
+
+> [Garbage Collection](https://docs.racket-lang.org/reference/garbagecollection.html)
+> [Raco](https://docs.racket-lang.org/raco/exe.html)
 
 ***
 
