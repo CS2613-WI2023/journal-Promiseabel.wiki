@@ -194,6 +194,7 @@ Racket has 12 Datatypes
 <details><summary><h7>Binding<h7></summary>
 
 <br>
+
 Using the `let` expression lets you create local bindings
 
 ```
@@ -212,6 +213,7 @@ Also using the `define` expression lets you create global bindings. _Defined und
 <details><summary><h7>Operators<h7></summary>
 
 <br>
+
 Basic Arithmetics
 ```
 ;Multiplication
