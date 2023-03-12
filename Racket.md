@@ -379,8 +379,7 @@ References for more information regarding this section's points
 >> [If](https://docs.racket-lang.org/reference/if.html)
 
 > Iterational Statements
->> [For](https://docs.racket-lang.org/reference/for.html#%28form._%28%28lib._racket%2Fprivate%2Fbase..rkt%29._for%29%29)
-
+>> [For](https://docs.racket-lang.org/reference/for.html#%28form._%28%28lib._racket%2Fprivate%2Fbase..rkt%29._for%29%29) <br>
 >> [Recursion](https://beautifulracket.com/explainer/recursion.html)
 
 ***
