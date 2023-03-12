@@ -104,6 +104,7 @@ In function calls, the function appearing immediately after the open parenthesis
 
 <details><summary><h7>Data Types<h7></summary>
 
+<br>
 Racket has 12 Datatypes
 1. Boolean 
 ```
@@ -116,7 +117,7 @@ Racket has 12 Datatypes
 0.5
 ```
 3. Character 
-```js 
+```
 > (integer->char 65)
 #\A
 ```
