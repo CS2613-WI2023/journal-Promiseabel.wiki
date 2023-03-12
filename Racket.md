@@ -191,6 +191,112 @@ Racket has 12 Datatypes
 ```
 </details>
 
+<details><summary><h7>Binding<h7></summary>
+
+Using the `let` expression lets you create local bindings
+
+```
+> (let ([x 5]) x)
+5
+> (let ([x 5])
+    (let ([x 2]
+          [y x])
+      (list y x)))
+'(5 2)
+```
+
+Also using the `define` expression lets you create global bindings. _Defined under functions_
+</details>
+
+<details><summary><h7>Operators<h7></summary>
+
+Basic Arithmetics
+```
+;Multiplication
+> (* 5 3)
+15
+
+;Addition
+> (+ 3 2 5 8)
+18
+
+;Substraction
+> (- 5 3)
+2
+
+;Division
+> (/ 12 2)
+6
+
+;Modulo
+> (modulo 9 2)
+1
+
+;Expoent
+> (expt 16 1/2)
+4
+
+;Increment
+> (add1 2)
+3
+
+;Decrement
+> (sub1 2)
+1
+```
+
+Basic Comparison
+```
+;Less Than
+> (< 42 2/5)
+#false
+
+;Less Than or Equal to
+> (<= 42 2/5)
+#false
+
+;Greater Than
+> (> 42 2/5)
+#true
+
+;Greater Than or Equal to
+> (>= 42 42)
+#true
+
+;Equal
+> (= 42 2/5)
+#false
+```
+
+Basic Logical
+```
+;and
+> (and #t 5)
+5
+
+;or
+> (or #f 5)
+5
+
+;not
+> (not #false)
+#true
+
+;exclusive or
+> (xor #f 22)
+22
+```
+
+</details>
+
+<details><summary><h7>Conditional Statements<h7></summary>
+
+</details>
+
+<details><summary><h7>Iterational Statements<h7></summary>
+
+</details>
+
 <details><summary><h7>References<h7></summary>
 
 
