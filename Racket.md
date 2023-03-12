@@ -102,7 +102,7 @@ In function calls, the function appearing immediately after the open parenthesis
 
 </details>
 
-<details><summary><h2>Data Types<h2></summary>
+<details><summary><h7>Data Types<h7></summary>
 
 Racket has 12 Datatypes
 1. Boolean 
