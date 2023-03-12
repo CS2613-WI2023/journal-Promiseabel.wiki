@@ -304,16 +304,12 @@ Basic Logical
 **Cond**
 _Much like the if functionality, but provides more functionality by having more statements within._
 ```
-(cond
-      [(equal? line "SUM") (displayln (SUM (getValues)))]
-      [(equal? line "AVG") (displayln (AVG (getValues)))]
-      [(equal? line "MAX") (displayln (MAX (getValues)))]
-      [(equal? line "MIN") (displayln (MIN (getValues)))]
-      [(equal? line "FXP") (displayln (FXP (getValues)))]
-      [(equal? line "FPO") (displayln (FPO (getValues)))]
-      [(equal? line "FSN") (displayln (FSN (getValues)))]
-      [(equal? line "FCS") (displayln (FCS (getValues)))]
-      [else (display line)])
+> (cond
+   [(positive? -5) (error "doesn't get here")]
+   [(zero? -5) (error "doesn't get here, either")]
+   [(positive? 5) 'here]
+   [else 5])
+'here
 ```
 
 </details>
