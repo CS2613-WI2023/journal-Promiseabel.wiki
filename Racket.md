@@ -369,8 +369,7 @@ References for more information regarding this section's points
 >> [Datatypes](https://docs.racket-lang.org/guide/datatypes.html)
 
 > Binding
->> [Let](https://docs.racket-lang.org/reference/let.html)
-<br>
+>> [Let](https://docs.racket-lang.org/reference/let.html) <br>
 >> [Set](https://docs.racket-lang.org/reference/set_.html)
 
 > Operators
