@@ -318,6 +318,32 @@ _Much like the if functionality, but provides more functionality by having more 
 
 <details><summary><h7>Iterational Statements<h7></summary>
 
+<br>
+
+**Recursion**
+```
+(define (createList shape1 shape2 shapesList)
+  (set! shapesList (append shapesList (list shape1 shape2)))
+  (if (= (length shapesList) 6)
+      shapesList
+      (createList shape1 shape2 shapesList)
+  )
+)
+```
+
+**For**
+```
+(for ([i divisors])
+    (set! candidates (drop-divisible i candidates))
+  )
+
+(for ([i lst]
+        #:unless (xor (is-divisible i num) (= i num))
+        )
+    (set! lstReturned (append lstReturned (list i)))
+    )
+```
+
 </details>
 
 <details><summary><h7>References<h7></summary>
