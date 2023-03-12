@@ -359,28 +359,29 @@ _Much like the if functionality, but provides more functionality by having more 
 
 References for more information regarding this section's points
 
-[Racket-Lang Beginner](https://docs.racket-lang.org/htdp-langs/beginner.html)
 > Program
+>> [Racket-Lang Beginner](https://docs.racket-lang.org/htdp-langs/beginner.html)
 
-[Syntax/Semantics](https://cs.uwaterloo.ca/~plragde/flane/FICS/Syntax_and_semantics.html)
 > Functions
+>> [Syntax/Semantics](https://cs.uwaterloo.ca/~plragde/flane/FICS/Syntax_and_semantics.html)
 
-[Datatypes](https://docs.racket-lang.org/guide/datatypes.html)
 > Datatypes
+>> [Datatypes](https://docs.racket-lang.org/guide/datatypes.html)
 
-[Let](https://docs.racket-lang.org/reference/let.html)
-[Set](https://docs.racket-lang.org/reference/set_.html)
 > Binding
+>> [Let](https://docs.racket-lang.org/reference/let.html)
+>> [Set](https://docs.racket-lang.org/reference/set_.html)
 
-[Numbers](https://docs.racket-lang.org/htdp-langs/beginner.html#%28part._htdp-beginner._.Numbers__.Integers__.Rationals__.Reals__.Complex__.Exacts__.Inexacts%29)
 > Operators
+>> [Numbers](https://docs.racket-lang.org/htdp-langs/beginner.html#%28part._htdp-beginner._.Numbers__.Integers__.Rationals__.Reals__.Complex__.Exacts__.Inexacts%29)
 
-[If](https://docs.racket-lang.org/reference/if.html)
 > Conditional Statements
+>> [If](https://docs.racket-lang.org/reference/if.html)
 
-[For](https://docs.racket-lang.org/reference/for.html#%28form._%28%28lib._racket%2Fprivate%2Fbase..rkt%29._for%29%29)
-[Recursion](https://beautifulracket.com/explainer/recursion.html)
 > Iterational Statements
+>> [For](https://docs.racket-lang.org/reference/for.html#%28form._%28%28lib._racket%2Fprivate%2Fbase..rkt%29._for%29%29)
+>> [Recursion](https://beautifulracket.com/explainer/recursion.html)
+
 ***
 
 </details>
