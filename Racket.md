@@ -451,9 +451,13 @@ The `raco exe` command, which creates standalone executables that may be launche
 
 Garbage collection is used by Racket to automatically control memory use. The language does not give programmers direct access to memory.
 
+Racket has both advantages and disadvantages. On the positive side, Racket has an expressive syntax that makes it easy to write code in a concise and readable way. Its excellent documentation and active community provide new users with the resources they need to get started quickly. Racket also comes with a variety of useful tools, such as DrRacket, an integrated development environment (IDE) that provides syntax highlighting, code completion, and debugging support. Additionally, Racket's powerful macro system enables developers to write code that generates other code, which can be beneficial for reducing duplication and increasing code reuse. Lastly, Racket is well-suited for tasks such as artificial intelligence and language processing, thanks to its Lisp-like features that allow for sophisticated data manipulation.
+
+On the negative side, Racket's community is relatively small compared to other languages, which can make it more difficult to find resources or support when working on projects. Racket also has a limited set of libraries compared to other languages, which can make it more challenging to find pre-existing code to use in projects. Additionally, Racket is an interpreted language, which means that it can be slower than compiled languages like C or Rust, particularly for computationally intensive tasks. Lastly, Racket has a steep learning curve, particularly for developers who are new to Lisp-like languages or functional programming. This can make it more difficult for new developers to get started with the language, which can be a significant disadvantage for those looking to develop projects quickly.
+
 <details><summary><h7>References<h7></summary>
 
-> [Garbage Collection](https://docs.racket-lang.org/reference/garbagecollection.html)
+> [Garbage Collection](https://docs.racket-lang.org/reference/garbagecollection.html) <br>
 > [Raco](https://docs.racket-lang.org/raco/exe.html)
 
 ***
