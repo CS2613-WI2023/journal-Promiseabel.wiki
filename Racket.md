@@ -436,6 +436,7 @@ Overall, Racket is a flexible and powerful language that supports a range of pro
 Strings, lists, vectors, hash tables, and numbers (such as integers, rationals, and floating) are some of the built-in data types and structures in Racket. To develop complicated data structures and algorithms, these data kinds and structures can be combined and handled in a wide variety of ways.
 
 Racket contains a huge number of standard and customized libraries that offer additional functionality for things like file input/output, network programming, regular expressions, and more, in addition to the built-in data types and structures. These libraries offer pre-built modules and functions that you may use in your code, which can save you time and effort.
+
 Here are some of Rackets Libraries:
 
 The `racket/draw` library provides basic drawing tools, including drawing contexts such as bitmaps and PostScript files.
