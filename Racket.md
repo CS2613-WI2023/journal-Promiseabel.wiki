@@ -435,7 +435,25 @@ Overall, Racket is a flexible and powerful language that supports a range of pro
 
 Strings, lists, vectors, hash tables, and numbers (such as integers, rationals, and floating) are some of the built-in data types and structures in Racket. To develop complicated data structures and algorithms, these data kinds and structures can be combined and handled in a wide variety of ways.
 
-Racket contains a huge number of standard and customised libraries that offer additional functionality for things like file input/output, network programming, regular expressions, and more, in addition to the built-in data types and structures. These libraries offer pre-built modules and functions that you may use in your code, which can save you time and effort.
+Racket contains a huge number of standard and customized libraries that offer additional functionality for things like file input/output, network programming, regular expressions, and more, in addition to the built-in data types and structures. These libraries offer pre-built modules and functions that you may use in your code, which can save you time and effort.
+Here are some of Rackets Libraries:
+
+The `racket/draw` library provides basic drawing tools, including drawing contexts such as bitmaps and PostScript files.
+
+The `racket/gui` library provides GUI widgets such as windows, buttons, checkboxes, and text fields. The library also includes a sophisticated and extensible text editor.
+
+The `pict` library provides a more functional abstraction layer over `racket/draw`. This layer is especially useful for creating slide presentations with `Slideshow`, but it is also useful for creating images for `Scribble` documents or other drawing tasks. Pictures created with the `pict` library can be rendered to any drawing context.
+
+The `2htdp/image` library is similar to `pict`. It is more streamlined for pedagogical use, but also slightly more specific to screen and bitmap drawing.
+
+The `sgl` library provides OpenGL for 3-D graphics. The context for rendering OpenGL can be a window or bitmap created with `racket/gui`.
+
+<details><summary><h7>References<h7></summary>
+
+> [Racket Libraries](https://docs.racket-lang.org/guide/More_Libraries.html)
+***
+
+</details>
 
 </details>
 
