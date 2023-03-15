@@ -459,7 +459,7 @@ On the negative side, Racket's community is relatively small compared to other l
 
 > [Garbage Collection](https://docs.racket-lang.org/reference/garbagecollection.html) <br>
 > [Raco](https://docs.racket-lang.org/raco/exe.html)
-
+> [Why Learn Racket?](https://www.micahcantor.com/blog/why-learn-racket/)
 ***
 
 </details>
