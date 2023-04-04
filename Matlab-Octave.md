@@ -3,11 +3,11 @@
 ***
 
 <p align="center">
-  <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTsIR5dAMleZ7osEjN5AuVSAXMlY1Oc4yFaWDT1GbpEUeH7uYc0P12F0V8XX-V9RbDAyuo&usqp=CAU" />
+  <img src="https://upload.wikimedia.org/wikipedia/commons/2/21/Matlab_Logo.png" />
 </p>
 
 <p align="center">
-<b><i>Racket</i></b> is a programming language with multiple paradigms, designed for general-purpose use. It comes as a multi-platform distribution that includes not only the Racket language and compiler, but also a vast standard library, an IDE, development tools, and a range of supplementary languages.
+With its rich library of functions and tools, <b><i>MATLAB</i></b>  enables users to solve complex problems and perform a wide range of tasks, from data analysis and simulation to machine learning and deep learning.
 </p>
 
 ***
