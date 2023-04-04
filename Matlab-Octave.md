@@ -3,7 +3,7 @@
 ***
 
 <p align="center">
-  <img src="https://upload.wikimedia.org/wikipedia/commons/2/21/Matlab_Logo.png" />
+  <img src="https://www.mathworks.com/help/examples/matlab/win64/MatlabLogoExample_08.png" />
 </p>
 
 <p align="center">
