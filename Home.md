@@ -6,4 +6,4 @@
 
 [Racket](https://github.com/CS2613-WI2023/journal-Promiseabel/wiki/Racket)
 
-[Matlab/Octave](https://github.com/CS2613-WI2023/journal-Promiseabel/wiki/Matlab-Octave)
+[Matlab](https://github.com/CS2613-WI2023/journal-Promiseabel/wiki/Matlab-Octave)
