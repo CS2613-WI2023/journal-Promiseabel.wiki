@@ -135,7 +135,9 @@ One aspect of MATLAB that can be easily abused is its ability to use global vari
 
 <br>
 
-References for more information regarding this section's points
+> [Javapoint](https://www.javatpoint.com/matlab) <br>
+> [Princeton](https://introcs.cs.princeton.edu/java/11matlab/) <br>
+> [Basics](https://www.theengineeringprojects.com/2022/10/basics-of-matlab.html)
 
 ***
 
