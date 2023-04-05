@@ -16,352 +16,6 @@ With its rich library of functions and tools, <b><i>MATLAB</i></b>  enables user
 
 <details><summary><h2>Syntax & Semantics<h2></summary>
 
-<details><summary><h7>Program<h7></summary>
-
-<br>
-A program in Racket consists of at least one of these
-
-```
-definition =  (define (name variable variable ...) expr)
-           |  (define name expr)
-           |  (define name (lambda (variable variable ...) expr))
-           |  (define-struct name (name ...))
-
-;This is a comment
-```
-
-A name or a variable is a sequence of characters not including a space or one of the following: ```" , ' ` ( ) [ ] { } | ; #```
-<br>As noted in previous code block that comments start with ```;```
-
-
-```
-expr = (name expr expr ...)
-     | (cond [expr expr] ... [expr expr])
-     | (cond [expr expr] ... [else expr])
-     | (if expr expr expr)
-     | (and expr expr expr ...)
-     | (or expr expr expr ...)
-     | name
-     | ’name
-     | ’()
-     | number
-     | boolean
-     | string
-     | character
-
-```
-
-A `number` is a number such as ```123```, ```3/2```, or ```5.5```.
-<br>A `boolean` is one of: ```#true``` or ```#false```. Alternative spellings for the ```#true``` constant are ```#t```, ```true```, and ```#T```. Similarly, ```#f```, ```false```, or ```#F``` are also recognized as ```#false```.
-<br>A `symbol` is a quote character followed by a name. A symbol is a value, just like ```42```, ```'()```, or ```#false```.
-<br>A ```string``` is a sequence of characters enclosed by a pair of ". Unlike symbols, strings may be split into characters and manipulated by a variety of functions. For example, ```"abcdef"```, ```"This is a string"```, and ```"This is a string with \" inside"``` are all strings.
-<br>A ```character``` begins with ```#\``` and has the name of the character. For example, ```#\a```, ```#\b```, and ```#\space``` are characters.
-
-```
-test-case  = (check-expect expr expr)
-             | (check-random expr expr)
-             | (check-within expr expr expr)
-             | (check-member-of expr expr ...)
-             | (check-range expr expr expr)
-             | (check-satisfied expr name)
-             | (check-error expr expr)
-             | (check-error expr)
-```
-
-```
-library-require = (require string)
-                | (require (lib string string ...))
-                | (require (planet string package))
-
-package = (string string number number)
-```
-
-</details>
-
-<details><summary><h7>Functions<h7></summary>
-
-<br>
-In function calls, the function appearing immediately after the open parenthesis can be any function defined with define or define-struct or any one of the pre-defined functions.
-
-<br>**define**
-```
-(define (name arg arg ...) expression)
-;or
-(define name expression)
-;or
-(define name (lambda (variable variable ...) expression))
-```
-
-**define-struct**
-<br>Used to making datatypes
-```
-(define-struct structure-name (field-name ...))
-;To call the structure
-(make-'structure-name' expression expression ...)
-```
-
-</details>
-
-<details><summary><h7>Data Types<h7></summary>
-<br>
-
-Racket has 12 Datatypes
-1. Boolean 
-```
-> (boolean? #t)
-#t
-```
-2. Number
-```
-> 0.5
-0.5
-```
-3. Character 
-```
-> (integer->char 65)
-#\A
-```
-4. String
-``` 
-> "Apple"
-"Apple"
-```
-5. Bytes/Byte Strings
-```
-;A byte is an exact integer between 0 and 255, inclusive.
-> (byte? 0)
-#t
-
-;Byte String is a sequence of bytes instead of characters
-> #"Apple"
-#"Apple"
-> (bytes-ref #"Apple" 0)
-65
-``` 
-6. Symbol
-```
-> (symbol? 'a)
-#t
-``` 
-7. Keyword 
-```
-> (string->keyword "apple")
-'#:apple
-``` 
-8. Pairs/Lists
-```
-> (cons 1 2)
-'(1 . 2)
-
-;A list is a combination of pairs that creates a linked list.
-> (cons 0 (cons 1 (cons 2 null)))
-'(0 1 2)
-> (list 0 1 2)
-'(0 1 2)
-
-;null is also an empty list
-> null
-'()
-``` 
-9. Vectors 
-```
-> #("a" "b" "c")
-'#("a" "b" "c")
-```
-10. Hash Tables
-```
-> (define ht (make-hash))
-> (hash-set! ht "apple" '(red round))
-> (hash-set! ht "banana" '(yellow long))
-> (hash-ref ht "apple")
-'(red round)
-```
-11. Boxes
-```
-> (define b (box "apple"))
-> b
-'#&"apple"
-```
-12.Void/Undefined
-```
-> (void)
-> (void 1 2 3)
-> (list (void))
-'(#<void>)
-```
-</details>
-
-<details><summary><h7>Binding<h7></summary>
-
-<br>
-
-Using the `let` expression lets you create local bindings
-
-```
-> (let ([x 5]) x)
-5
-> (let ([x 5])
-    (let ([x 2]
-          [y x])
-      (list y x)))
-'(5 2)
-```
-
-Also using the `define` expression lets you create global bindings. _Defined under functions_
-<br>To redefine or set them to a new value you need to use the `set!` functionality
-```
-> (define x 12)
-> (set! x (add1 x))
-> x
-13
-```
-</details>
-
-<details><summary><h7>Operators<h7></summary>
-
-<br>
-
-Basic Arithmetics
-```
-;Multiplication
-> (* 5 3)
-15
-
-;Addition
-> (+ 3 2 5 8)
-18
-
-;Substraction
-> (- 5 3)
-2
-
-;Division
-> (/ 12 2)
-6
-
-;Modulo
-> (modulo 9 2)
-1
-
-;Expoent
-> (expt 16 1/2)
-4
-
-;Increment
-> (add1 2)
-3
-
-;Decrement
-> (sub1 2)
-1
-```
-
-Basic Comparison
-```
-;Less Than
-> (< 42 2/5)
-#false
-
-;Less Than or Equal to
-> (<= 42 2/5)
-#false
-
-;Greater Than
-> (> 42 2/5)
-#true
-
-;Greater Than or Equal to
-> (>= 42 42)
-#true
-
-;Equal
-> (= 42 2/5)
-#false
-```
-
-Basic Logical
-```
-;and
-> (and #t 5)
-5
-
-;or
-> (or #f 5)
-5
-
-;not
-> (not #false)
-#true
-
-;exclusive or
-> (xor #f 22)
-22
-```
-
-</details>
-
-<details><summary><h7>Conditional Statements<h7></summary>
-
-<br>
-
-**If**
-```
-> (if 'we-have-no-bananas "yes" "no")
-"yes"
-```
-
-**Cond**
-_Much like the if functionality, but provides more functionality by having more statements within._
-```
-> (cond
-   [(positive? -5) (error "doesn't get here")]
-   [(zero? -5) (error "doesn't get here, either")]
-   [(positive? 5) 'here]
-   [else 5])
-'here
-```
-
-</details>
-
-<details><summary><h7>Iterational Statements<h7></summary>
-
-<br>
-
-**Recursion**
-```
-(define (createList shape1 shape2 shapesList)
-  (set! shapesList (append shapesList (list shape1 shape2)))
-  (if (= (length shapesList) 6)
-      shapesList
-      (createList shape1 shape2 shapesList)
-  )
-)
-```
-
-**For**
-```
-(for ([i divisors])
-    (set! candidates (drop-divisible i candidates))
-  )
-
-(for ([i lst]
-        #:unless (xor (is-divisible i num) (= i num))
-        )
-    (set! lstReturned (append lstReturned (list i)))
-    )
-```
-
-</details>
-
-<details><summary><h7>Closer Look<h7></summary>
-
-<br>
-
-One of the unique aspects of Racket is its macro system, which allows users to define their own syntactic forms that are integrated into the language's syntax. This can be extremely powerful for creating domain-specific languages or for extending the language in novel ways. Another handy aspect of Racket is its support for functional programming. Racket provides first-class functions, higher-order functions, and closures, which can make it easier to write concise and modular code. Racket also supports tail-call optimization, which allows for efficient recursion.
-
-However, some aspects of Racket can be easily abused, particularly its mutable variables and dynamic scoping. Racket provides mutable variables, but their use should be limited as much as possible, as mutable state can make code harder to reason about and more error-prone. Dynamic scoping can also make code harder to reason about, as the value of a variable can change depending on where the code is evaluated.
-
-</details>
 
 <details><summary><h7>References<h7></summary>
 
@@ -369,38 +23,12 @@ However, some aspects of Racket can be easily abused, particularly its mutable v
 
 References for more information regarding this section's points
 
-> Program
->> [Racket-Lang Beginner](https://docs.racket-lang.org/htdp-langs/beginner.html)
-
-> Functions
->> [Syntax/Semantics](https://cs.uwaterloo.ca/~plragde/flane/FICS/Syntax_and_semantics.html)
-
-> Datatypes
->> [Datatypes](https://docs.racket-lang.org/guide/datatypes.html)
-
-> Binding
->> [Let](https://docs.racket-lang.org/reference/let.html) <br>
->> [Set](https://docs.racket-lang.org/reference/set_.html)
-
-> Operators
->> [Numbers](https://docs.racket-lang.org/htdp-langs/beginner.html#%28part._htdp-beginner._.Numbers__.Integers__.Rationals__.Reals__.Complex__.Exacts__.Inexacts%29)
-
-> Conditional Statements
->> [If](https://docs.racket-lang.org/reference/if.html)
-
-> Iterational Statements
->> [For](https://docs.racket-lang.org/reference/for.html#%28form._%28%28lib._racket%2Fprivate%2Fbase..rkt%29._for%29%29) <br>
->> [Recursion](https://beautifulracket.com/explainer/recursion.html)
-
-> Closer Look
->> [Macros](https://docs.racket-lang.org/guide/macros.html)
-
 ***
 
 </details>
 
 <p align="center">
-  <img src="https://www.bookmyessay.com/wp-content/uploads/2018/04/Racket-Programming-.png" />
+  <img src="https://www.simplilearn.com/ice9/free_resources_article_thumb/an_introduction_to_Matlab_Arrays.jpg" />
 </p>
 
 </details>
@@ -420,6 +48,10 @@ MATLAB supports object-oriented programming (OOP) through the use of classes and
 ***
 
 </details>
+
+<p align="center">
+  <img src="https://images.theengineeringprojects.com/image/webp/2022/10/introduction-to-matlab-1.jpg.webp?ssl=1" />
+</p>
 
 </details>
 
@@ -522,6 +154,11 @@ fprintf('Optimized f = %f\n', fval);
 
 </details>
 
+
+<p align="center">
+  <img src="https://i.pinimg.com/736x/9b/7a/10/9b7a10340d0ff84a843c13be6b4a10d2.jpg" />
+</p>
+
 </details>
 
 </details>
@@ -547,7 +184,7 @@ However, MATLAB does have some potential downsides to consider. One of the main 
 </details>
 
 <p align="center">
-  <img src="https://fossbytes.com/wp-content/uploads/2015/06/racket-language-1-7281-1200x720.jpg" />
+  <img src="https://qph.cf2.quoracdn.net/main-qimg-ca92ead913fd1945249a3164e559eeb6-lq" />
 </p>
 
 ***
