@@ -35,7 +35,41 @@ References for more information regarding this section's points
 
 <details><summary><h2>Supported Paradigms<h2></summary>
 
-MATLAB is a programming language that supports various programming paradigms such as procedural, functional, and object-oriented programming. It is primarily used for numerical computing and data analysis, and its basic building blocks have been abstracted in a way that makes it easy to use for these purposes. The language supports both imperative and declarative programming styles, which allows for flexibility in programming approaches.
+MATLAB is a programming language that supports various programming paradigms such as procedural, functional, and object-oriented programming. It is primarily used for numerical computing and data analysis, and its basic building blocks have been abstracted in a way that makes it easy to use for these purposes. 
+
+>In procedural programming, MATLAB allows the use of control structures such as for loops, while loops, and if statements to control the flow of the program. Functions are also used extensively in procedural programming to modularize code and make it more manageable.<br><br>
+>In functional programming, MATLAB treats functions as first-class objects, which means they can be used as inputs and outputs of other functions. MATLAB also includes a range of built-in functions for manipulating and transforming data.<br><br>
+>In object-oriented programming, MATLAB provides support for classes, objects, and inheritance. This allows users to create custom data types and methods to perform operations on those data types. MATLAB also includes a number of built-in classes, such as handle classes for creating objects that can be modified in place.
+
+The language supports both imperative and declarative programming styles, which allows for flexibility in programming approaches.
+
+>Matlab is primarily an imperative programming language, which means that it executes a sequence of commands to perform a desired action. However, it also supports declarative programming to some extent.<br>
+>>An imperative approach is used to calculate the sum of elements in an array using a for loop. The program executes a sequence of commands to iterate through the array and accumulate the sum.
+```matlab
+% Calculate the sum of elements in an array using a for loop
+a = [1, 2, 3, 4, 5];
+sum = 0;
+for i = 1:length(a)
+    sum = sum + a(i);
+end
+disp(sum)
+```
+>In Matlab, declarative programming can be achieved through the use of built-in functions for manipulating data, such as the find and filter functions for searching and extracting data, or the sort and unique functions for sorting and removing duplicates in arrays. These functions allow the user to express what they want to achieve, rather than how to achieve it, which is a key characteristic of declarative programming.<br>
+>>A declarative approach is used to calculate the sum of elements in an array using the built-in sum function. The user expresses what they want to achieve (i.e., the sum of elements in the array) rather than how to achieve it.
+```matlab
+% Calculate the sum of elements in an array using built-in sum function
+a = [1, 2, 3, 4, 5];
+sum = sum(a);
+disp(sum)
+```
+>Additionally, Matlab supports a limited form of declarative programming through the use of logical indexing, which allows the user to select elements in an array based on a logical condition. This can be useful for filtering and transforming data in a more declarative manner.<br>
+>>A limited form of declarative programming is used to filter out negative elements in an array using logical indexing. The user expresses a condition that should be met (i.e., the element is positive) to select elements from the array.
+```matlab
+% Filter out negative elements in an array using logical indexing
+a = [1, -2, 3, -4, 5];
+positive = a(a > 0);
+disp(positive)
+```
 
 MATLAB uses a pass-by-value mechanism for function arguments, which means that the function receives a copy of the input argument rather than a reference to the original object. However, MATLAB does allow for handle objects, which are essentially pointers to objects that can be modified in place.
 
