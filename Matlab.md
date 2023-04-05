@@ -79,6 +79,14 @@ MATLAB supports object-oriented programming (OOP) through the use of classes and
 
 <details><summary><h7>References<h7></summary>
 
+> Paradigms
+>>[MatLab For Beginners](https://www.cdslab.org/matlab/notes/preliminary-foundations/matlab-for-beginners/index.html) <br>
+>>[Declarative](https://ptolemy.berkeley.edu/eecs20/week3/declarative.html)
+
+> Misc
+>> [Pass-By-Value](https://www.mathworks.com/help/matlab/matlab_prog/avoid-unnecessary-copies-of-data.html) <br>
+>> [Dynamic](https://introcs.cs.princeton.edu/java/11matlab/) <br>
+>> [Abstraction](https://www.mathworks.com/help/matlab/matlab_oop/hierarchies-of-classes-concepts.html)
 ***
 
 </details>
