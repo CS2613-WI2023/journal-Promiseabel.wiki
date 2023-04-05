@@ -407,21 +407,15 @@ References for more information regarding this section's points
 
 <details><summary><h2>Supported Paradigms<h2></summary>
 
-Programming techniques supported by the multi-paradigm language Racket include object-oriented, functional, logical, and procedural programming. It is a dynamically typed language that allows many types of polymorphism, including static and dynamic typing, but does not enable multiple inheritance.
+MATLAB is a programming language that supports various programming paradigms such as procedural, functional, and object-oriented programming. It is primarily used for numerical computing and data analysis, and its basic building blocks have been abstracted in a way that makes it easy to use for these purposes. The language supports both imperative and declarative programming styles, which allows for flexibility in programming approaches.
 
-The fundamental building blocks of a programme in Racket are abstracted into expressions, which the interpreter evaluates to produce a value. Using control structures like conditionals, loops, and functions, these expressions can be coupled to create more sophisticated expressions and programmes. Hash tables, lists, vectors, sets, and other built-in data structures are all available in Racket.
+MATLAB uses a pass-by-value mechanism for function arguments, which means that the function receives a copy of the input argument rather than a reference to the original object. However, MATLAB does allow for handle objects, which are essentially pointers to objects that can be modified in place.
 
-Both declarative and imperative programming idioms are supported by Racket. Declarative programming puts more emphasis on what the desired outcome is while imperative programming focuses on how to carry out a task. Both approaches are supported by Racket's support for functional programming and mutable variables.
+In terms of typing, MATLAB uses dynamic typing, which means that variables can change types as needed during runtime. This makes it easy to work with data of different types without having to explicitly convert them. However, MATLAB does have built-in types such as double, char, and logical, which can be used to specify the type of a variable if necessary.
 
-Racket uses the value method to pass parameters, but for non-primitive types, this results in a reference to the object. Because Racket offers both static and dynamic typing, programmers can select the one that best suits their needs. The language is mainly dynamically typed, though, so type verification happens during runtime rather than during compilation.
-
-Racket provides support for several types of polymorphism, including parametric polymorphism (also known as generics), ad-hoc polymorphism (also known as overloading), and subtype polymorphism (also known as inheritance). However, Racket does not support multiple inheritance, meaning that a class can only inherit from one superclass at a time.
-
-Overall, Racket is a flexible and powerful language that supports a range of programming styles and paradigms, making it well-suited for a wide variety of programming tasks.
+MATLAB supports object-oriented programming (OOP) through the use of classes and objects. It includes features such as inheritance, polymorphism, and encapsulation, which allow for code reuse and increased modularity. However, unlike some other OOP languages, MATLAB does not support multiple inheritance.
 
 <details><summary><h7>References<h7></summary>
-
->[Concepts](https://docs.racket-lang.org/racket-glossary/index.html)
 
 ***
 
@@ -433,25 +427,97 @@ Overall, Racket is a flexible and powerful language that supports a range of pro
 
 <br>
 
-Strings, lists, vectors, hash tables, and numbers (such as integers, rationals, and floating) are some of the built-in data types and structures in Racket. To develop complicated data structures and algorithms, these data kinds and structures can be combined and handled in a wide variety of ways.
+MATLAB offers a wide variety of data types, including numeric types (such as double, single, and int), logical types, and string types. It also has built-in support for complex numbers, which can be useful in many scientific and engineering applications.
 
-Racket contains a huge number of standard and customized libraries that offer additional functionality for things like file input/output, network programming, regular expressions, and more, in addition to the built-in data types and structures. These libraries offer pre-built modules and functions that you may use in your code, which can save you time and effort.
+In addition to its built-in data types, MATLAB provides a variety of data structures that can be used to organize and manipulate data. For example, MATLAB offers arrays, matrices, cell arrays, and structures, which can be used for tasks such as storing and manipulating data, representing graphs and networks, and organizing code.
 
-Here are some of Rackets Libraries:
+MATLAB offers a wide range of libraries and toolboxes that provide specialized functionality for various scientific and engineering applications. Here are some examples of MATLAB libraries:
 
-The `racket/draw` library provides basic drawing tools, including drawing contexts such as bitmaps and PostScript files.
+<details><summary><h7>Signal Processing Toolbox: This toolbox provides functions for filtering, spectral analysis, and signal processing.<h7></summary>
 
-The `racket/gui` library provides GUI widgets such as windows, buttons, checkboxes, and text fields. The library also includes a sophisticated and extensible text editor.
+<br>
 
-The `pict` library provides a more functional abstraction layer over `racket/draw`. This layer is especially useful for creating slide presentations with `Slideshow`, but it is also useful for creating images for `Scribble` documents or other drawing tasks. Pictures created with the `pict` library can be rendered to any drawing context.
+```matlab
+% Load a speech signal
+[speech, fs] = audioread('sp10.wav');
 
-The `2htdp/image` library is similar to `pict`. It is more streamlined for pedagogical use, but also slightly more specific to screen and bitmap drawing.
+% Create a bandpass filter
+bpFilt = designfilt('bandpassfir','FilterOrder',30, ...
+    'CutoffFrequency1',300,'CutoffFrequency2',3000, ...
+    'SampleRate',fs);
 
-The `sgl` library provides OpenGL for 3-D graphics. The context for rendering OpenGL can be a window or bitmap created with `racket/gui`.
+% Apply the filter to the speech signal
+filteredSpeech = filtfilt(bpFilt, speech);
+
+% Plot the original and filtered signals
+t = (0:length(speech)-1)/fs;
+figure;
+plot(t, speech, 'b');
+hold on;
+plot(t, filteredSpeech, 'r');
+legend('Original Speech', 'Filtered Speech');
+xlabel('Time (s)');
+ylabel('Amplitude');
+
+```
+
+>This code loads a speech signal from an audio file, creates a bandpass filter using the `designfilt` function from the Signal Processing Toolbox, applies the filter to the speech signal using the `filtfilt` function, and plots the original and filtered signals using the `plot` function.
+
+</details>
+
+<details><summary><h7>Image Processing Toolbox: This toolbox provides functions for image processing, including image enhancement, restoration, and segmentation.<h7></summary>
+
+<br>
+
+```matlab
+% Load an image
+I = imread('cameraman.tif');
+
+% Detect edges using the Canny method
+BW = edge(I, 'canny');
+
+% Display the original and edge-detected images
+figure;
+subplot(1, 2, 1);
+imshow(I);
+title('Original Image');
+subplot(1, 2, 2);
+imshow(BW);
+title('Edge-Detected Image');
+```
+
+>This code loads an image, detects edges in the image using the Canny method with the `edge` function from the Computer Vision Toolbox, and displays the original and edge-detected images using the `imshow` and `subplot` functions.
+
+</details>
+
+<details><summary><h7>Optimization Toolbox: This toolbox provides functions for solving optimization problems, including linear programming, nonlinear optimization, and mixed-integer optimization.<h7></summary>
+
+<br>
+
+```matlab
+% Define the objective function
+f = @(x) 100*(x(2) - x(1)^2)^2 + (1 - x(1))^2;
+
+% Define the initial point for the optimization
+x0 = [-1.2, 1];
+
+% Set the options for the optimization algorithm
+options = optimoptions('fminunc', 'Algorithm', 'quasi-newton', 'Display', 'iter');
+
+% Run the optimization
+[x, fval] = fminunc(f, x0, options);
+
+% Display the optimized values
+fprintf('Optimized x = [%f, %f]\n', x(1), x(2));
+fprintf('Optimized f = %f\n', fval);
+```
+
+>This code defines an objective function, sets an initial point for the optimization, sets options for the optimization algorithm using the `optimoptions` function from the Optimization Toolbox, runs the optimization using the `fminunc` function, and displays the optimized values using the `fprintf` function.
+
+</details>
 
 <details><summary><h7>References<h7></summary>
 
-> [Racket Libraries](https://docs.racket-lang.org/guide/More_Libraries.html)
 ***
 
 </details>
@@ -462,23 +528,20 @@ The `sgl` library provides OpenGL for 3-D graphics. The context for rendering Op
 
 <details><summary><h2>Under-The-Hood<h2></summary>
 
-Racket is a programming language that can be used to create more complex software projects or for scripting.
+MATLAB is a language that can be used both for scripting and programming. It is an interpreted language, meaning that the code is executed line by line rather than being compiled into an executable. However, MATLAB has a Just-In-Time (JIT) compilation feature, which can improve performance by compiling frequently used code on the fly.
 
-According to the requirements of the developer, racket code can either be interpreted or compiled. DrRacket, the Racket interpreter, enables programmers to quickly test and experiment with their code, and the Racket compiler can produce machine code that is optimised for swift execution.
+In terms of memory management, MATLAB has an automatic memory management system, meaning that the programmer does not need to worry about memory allocation and deallocation. The language handles memory management for you, which can make programming in MATLAB simpler and less error-prone.
 
-The `raco exe` command, which creates standalone executables that may be launched on any system that supports the same operating system and CPU architecture, is one way that Racket enables creating executables.
+While you don't have direct access to memory in MATLAB, you can use functions like "whos" and "memory" to check the current memory usage and available memory.
 
-Garbage collection is used by Racket to automatically control memory use. The language does not give programmers direct access to memory.
+MATLAB is well-known for its excellent interface capabilities with other languages and hardware. It has built-in support for interfacing with C, C++, Java, Python, and many other languages. Additionally, MATLAB has toolboxes that allow you to interface with hardware such as cameras, sensors, and other devices. Overall, MATLAB is a powerful language with strong capabilities for interfacing with other languages and hardware.
 
-Racket has both advantages and disadvantages. On the positive side, Racket has an expressive syntax that makes it easy to write code in a concise and readable way. Its excellent documentation and active community provide new users with the resources they need to get started quickly. Racket also comes with a variety of useful tools, such as DrRacket, an integrated development environment (IDE) that provides syntax highlighting, code completion, and debugging support. Additionally, Racket's powerful macro system enables developers to write code that generates other code, which can be beneficial for reducing duplication and increasing code reuse. Lastly, Racket is well-suited for tasks such as artificial intelligence and language processing, thanks to its Lisp-like features that allow for sophisticated data manipulation.
+MATLAB is a widely used programming language and numerical computing software that offers many advantages to its users. Its rich library of functions and tools makes it an ideal choice for data analysis, algorithm development, and visualization. It is a powerful language that can handle complex mathematical computations with ease, and its user-friendly interface and straightforward syntax make it easy to learn and use. Additionally, MATLAB has a large community of users and a wealth of online resources available, which can be very helpful for troubleshooting and learning new skills.
 
-On the negative side, Racket's community is relatively small compared to other languages, which can make it more difficult to find resources or support when working on projects. Racket also has a limited set of libraries compared to other languages, which can make it more challenging to find pre-existing code to use in projects. Additionally, Racket is an interpreted language, which means that it can be slower than compiled languages like C or Rust, particularly for computationally intensive tasks. Lastly, Racket has a steep learning curve, particularly for developers who are new to Lisp-like languages or functional programming. This can make it more difficult for new developers to get started with the language, which can be a significant disadvantage for those looking to develop projects quickly.
+However, MATLAB does have some potential downsides to consider. One of the main criticisms of MATLAB is that it can be quite expensive to purchase and maintain, which may be a barrier to entry for some users. Additionally, because MATLAB is an interpreted language, it can be slower than compiled languages like C or C++. While MATLAB does have a JIT compilation feature to improve performance, it may not be as fast as some other languages for certain types of computations. Finally, some users may find that MATLAB's automatic memory management system can be limiting in certain situations, as it does not provide direct access to memory. Despite these potential downsides, MATLAB remains a powerful and widely used language for scientific and engineering applications.
 
 <details><summary><h7>References<h7></summary>
 
-> [Garbage Collection](https://docs.racket-lang.org/reference/garbagecollection.html) <br>
-> [Raco](https://docs.racket-lang.org/raco/exe.html)
-> [Why Learn Racket?](https://www.micahcantor.com/blog/why-learn-racket/)
 ***
 
 </details>
