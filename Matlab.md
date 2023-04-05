@@ -125,8 +125,10 @@ end
 %5
 ```
 
+</details>
 
 One aspect that is unique to MATLAB is its built-in support for matrix operations. This makes it particularly useful for working with data sets and performing linear algebra operations. Additionally, MATLAB has a large number of specialized toolboxes and libraries that make it easier to work with specific types of data or perform specialized computations. <br>
+
 One aspect of MATLAB that can be easily abused is its ability to use global variables. While this can be convenient, it can also make code difficult to debug and maintain. Additionally, MATLAB can be slow when compared to other programming languages, particularly when working with large datasets. Also, the use of built-in functions and toolboxes can be easily abused, leading to code that is difficult to read, understand, and maintain. It is important to strike a balance between using built-in functions and writing your own code to achieve a good programming practice.
 
 <details><summary><h7>References<h7></summary>
