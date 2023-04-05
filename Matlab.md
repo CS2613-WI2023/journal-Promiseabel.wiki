@@ -192,6 +192,14 @@ fprintf('Optimized f = %f\n', fval);
 
 <details><summary><h7>References<h7></summary>
 
+> Libraries
+>> [Signal Processing](https://www.mathworks.com/help/overview/signal-processing.html?s_tid=hc_product_group_bc)<br>
+>> [BandPass Filter](https://www.mathworks.com/help/signal/ref/bandpass.html?searchHighlight=bandpass%20filter%20example&s_tid=srchtitle_bandpass%2520filter%2520example_1)<br><br>
+>> [Image Processing and Computer Vision](https://www.mathworks.com/help/overview/image-processing-and-computer-vision.html?s_tid=hc_product_group_bc) <br>
+>> [Edge Detection](https://www.mathworks.com/help/images/edge-detection.html)<br><br>
+>> [Optimization Toolbox](https://www.mathworks.com/help/optim/index.html?s_tid=CRUX_lftnav)<br>
+>> [Tutorial](https://www.mathworks.com/help/optim/ug/optimization-toolbox-tutorial.html)
+
 ***
 
 </details>
