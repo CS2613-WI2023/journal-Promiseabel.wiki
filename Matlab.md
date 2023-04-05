@@ -16,6 +16,118 @@ With its rich library of functions and tools, <b><i>MATLAB</i></b>  enables user
 
 <details><summary><h2>Syntax & Semantics<h2></summary>
 
+The syntax of MATLAB is quite similar to that of other programming languages, such as C or Python. However, there are some key differences, especially when it comes to working with matrices and arrays. For example, in MATLAB, indexing starts at 1 instead of 0. This means that the first element of a vector or matrix is always accessed using the index 1, not 0. Statements are written in lines and the end of each statement is marked by a semicolon(if you omit the semicolon you get an echo response). Variables are assigned using the equal sign `=` and are case-sensitive.
+
+Built-in types of data. "Everything is an array", MATLAB has several built-in data types, including: <br>
+Numeric: Double (default), Single, Int8, Uint8, Int16, Uint16, Int32, Uint32, Int64, Uint64, and Complex. <br>
+Logical: True `1` or False`0`. <br>
+Character: Single quotes used to delimit the characters. <br>
+String: Double quotes used to delimit the strings. <br>
+
+Scalar operators. `+`, `-`, `*`, `/` (floating point division), `^` (for exponentiation).
+
+Comparison operators. `<` `<=` `>` `>=` `==` `~=` (instead of !=). Returns a logical.
+
+Boolean operators. `&&`, `||`, `~` (instead of !)
+
+<details><summary><h7>Basic operations examples:<h7></summary>
+
+```matlab
+% Create a row vector
+a = [1 2 3 4 5];
+
+% Create a column vector
+b = [1; 2; 3; 4; 5];
+
+% Transpose the row vector to create a column vector
+c = a';
+
+% Add two vectors
+d = a + b;
+
+% Multiply two vectors element-wise
+e = a .* b;
+
+% Take the dot product of two vectors
+f = dot(a, b);
+
+% Define a vector and perform some basic operations
+a = [1 2 3 4 5];
+b = [6 7 8 9 10];
+c = a + b;
+d = a .* b;
+
+% Use built-in functions to compute some statistics
+mean_a = mean(a);
+median_a = median(a);
+std_a = std(a);
+
+% Define a matrix and perform some basic operations
+A = [1 2 3; 4 5 6; 7 8 9];
+B = [10 11 12; 13 14 15; 16 17 18];
+C = A * B;
+D = A' * B;
+
+% Use built-in functions to manipulate matrices
+size_A = size(A);
+reshape_A = reshape(A, [9 1]);
+
+```
+
+</details>
+
+<details><summary><h7>Conditional Examples<h7></summary>
+
+```matlab
+
+x = 10;
+if x < 5
+    disp('x is less than 5');
+elseif x == 5
+    disp('x is equal to 5');
+else
+    disp('x is greater than 5');
+end
+%Output: x is greater than 5
+
+day = 'Monday';
+switch day
+    case 'Monday'
+        disp('Today is Monday');
+    case 'Tuesday'
+        disp('Today is Tuesday');
+    otherwise
+        disp('Today is not Monday or Tuesday');
+end
+%Output: Today is Monday
+```
+
+</details>
+
+<details><summary><h7>Iterative Examples<h7></summary>
+
+```matlab
+for i = 1:5
+    disp(i);
+end
+
+x = 1;
+while x <= 5
+    disp(x);
+    x = x + 1;
+end
+
+%Both Output:
+%1
+%2
+%3
+%4
+%5
+```
+
+
+One aspect that is unique to MATLAB is its built-in support for matrix operations. This makes it particularly useful for working with data sets and performing linear algebra operations. Additionally, MATLAB has a large number of specialized toolboxes and libraries that make it easier to work with specific types of data or perform specialized computations. <br>
+One aspect of MATLAB that can be easily abused is its ability to use global variables. While this can be convenient, it can also make code difficult to debug and maintain. Additionally, MATLAB can be slow when compared to other programming languages, particularly when working with large datasets. Also, the use of built-in functions and toolboxes can be easily abused, leading to code that is difficult to read, understand, and maintain. It is important to strike a balance between using built-in functions and writing your own code to achieve a good programming practice.
 
 <details><summary><h7>References<h7></summary>
 
@@ -229,6 +341,11 @@ However, MATLAB does have some potential downsides to consider. One of the main 
 
 <details><summary><h7>References<h7></summary>
 
+> [JIT](https://lips.cs.princeton.edu/jit-compilation-in-matlab/) <br>
+> [AvD](https://www.javatpoint.com/advantages-and-disadvantages-of-matlab) <br>
+> [Memory](https://www.mathworks.com/help/matlab/ref/memory.html) <br>
+> [Whos](https://www.mathworks.com/help/matlab/ref/whos.html) <br>
+> [Interfaces](https://www.mathworks.com/help/matlab/external-language-interfaces.html)
 ***
 
 </details>
